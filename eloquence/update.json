@@ -1,6 +1,6 @@
 {
-  "versionCode": 2612004,
-  "versionName": "26.12.4",
-  "whatsNew": "Update popup: the Not now button is gone, so the popup now only has Update now. Tapping it downloads the update inside the app, with no browser opened. The popup shows download progress, and TalkBack announces it. When the download finishes, the popup shows Install now, which opens Android's own installer straight away. You still tap Install in Android's prompt. The first time, Android may ask you to allow this app to install updates; allow it, come back, and tap Install now. This update adds the permission to install apps (REQUEST_INSTALL_PACKAGES). Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=18inX2oWPS3948T1HWKhZotqsE64pnjsN&export=download&confirm=t"
+  "versionCode": 2612005,
+  "versionName": "26.12.5",
+  "whatsNew": "This is a test update of the update system itself. Nothing else changed: no feature, setting or fix is different from the previous version. Use it to check the update popup, the in-app download with progress, and the Install now button.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1sc4T20hbpylzu4EwKgwSS9wtRiaZVYQ6&export=download&confirm=t"
 }
