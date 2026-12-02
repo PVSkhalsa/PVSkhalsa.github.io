@@ -1,6 +1,6 @@
 {
-  "versionCode": 2612007,
-  "versionName": "26.12.7",
-  "whatsNew": "Installing is now done by the app itself. After the download, the popup shows Installing update and the app hands the update to Android's session installer, with no separate installer page opening. This update itself will still show one Android confirmation, because Android only allows prompt-free updates for an app that this same app installed. After this version, later updates can install without any prompt on Android 12 and newer, and the app restarts when done. If Android needs a tap, its own prompt appears. If you cancel it, an Install now button stays in the popup. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=17N_71fMJob-zP4dNy6GtHTfN2IRaWveQ&export=download&confirm=t"
+  "versionCode": 2612008,
+  "versionName": "26.12.8",
+  "whatsNew": "This is a test update for checking the new in-app install flow. Nothing else changed: no feature, setting or fix is different from the previous version.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1WGfn7XP2UC8uKkWJnXNCzw9E3Pj2RPBd&export=download&confirm=t"
 }
