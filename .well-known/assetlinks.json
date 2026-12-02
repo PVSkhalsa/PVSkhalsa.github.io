@@ -1,26 +1,40 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.pvskhalsa.app.sachkhandkirtan",
-      "sha256_cert_fingerprints": ["F5:49:3C:65:4C:3A:B7:D2:07:10:45:0C:DF:1C:23:A9:19:F2:88:4C:CE:80:37:7F:CF:4A:42:94:EF:D7:96:B0"]
+      "sha256_cert_fingerprints": [
+        "F5:49:3C:65:4C:3A:B7:D2:07:10:45:0C:DF:1C:23:A9:19:F2:88:4C:CE:80:37:7F:CF:4A:42:94:EF:D7:96:B0"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.pvskhalsa.universalradio",
-      "sha256_cert_fingerprints": ["5C:60:E0:B5:26:60:BC:19:20:F5:C4:4B:17:71:DD:FE:3D:F8:E3:E0:E3:93:D0:5B:62:8D:63:28:72:8B:F6:B5", "1E:12:C6:CD:C9:DA:3D:9F:F1:BD:8D:13:29:D1:7B:DD:8A:CA:A9:DD:97:1A:D1:7F:EB:61:6A:B8:9C:99:08:8F"]
+      "sha256_cert_fingerprints": [
+        "5C:60:E0:B5:26:60:BC:19:20:F5:C4:4B:17:71:DD:FE:3D:F8:E3:E0:E3:93:D0:5B:62:8D:63:28:72:8B:F6:B5",
+        "1E:12:C6:CD:C9:DA:3D:9F:F1:BD:8D:13:29:D1:7B:DD:8A:CA:A9:DD:97:1A:D1:7F:EB:61:6A:B8:9C:99:08:8F"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.pvskhalsa.app.blindcafe",
-      "sha256_cert_fingerprints": ["17:7A:9C:92:7C:64:74:AE:35:A9:0C:19:A9:91:0E:DC:58:B6:4E:BE:50:FE:08:FC:05:42:06:00:B4:81:AD:9E"]
+      "sha256_cert_fingerprints": [
+        "17:7A:9C:92:7C:64:74:AE:35:A9:0C:19:A9:91:0E:DC:58:B6:4E:BE:50:FE:08:FC:05:42:06:00:B4:81:AD:9E",
+        "C7:B2:A8:6C:14:43:DE:DD:C0:7D:43:7E:71:56:53:6A:2E:59:70:12:B8:EB:F9:AD:7F:64:56:22:07:56:45:37"
+      ]
     }
   }
 ]
