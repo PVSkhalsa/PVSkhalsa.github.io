@@ -1,6 +1,6 @@
 {
-  "versionCode": 2612005,
-  "versionName": "26.12.5",
-  "whatsNew": "This is a test update of the update system itself. Nothing else changed: no feature, setting or fix is different from the previous version. Use it to check the update popup, the in-app download with progress, and the Install now button.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1sc4T20hbpylzu4EwKgwSS9wtRiaZVYQ6&export=download&confirm=t"
+  "versionCode": 2612006,
+  "versionName": "26.12.6",
+  "whatsNew": "Update popup changes. When you tap Update now, the popup now shows only Downloading update with the live percentage. The What's new text and everything else are hidden during the download. TalkBack announces the percentage about every 10 percent, not on every change. When the download finishes, Android's installer opens automatically, so you no longer need to tap Install now. You still tap Install in Android's prompt. If the installer does not open, an Install now button is still there. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=138pX3ZXPnpxv9YDc1C8YtBqa15xwjWHX&export=download&confirm=t"
 }
