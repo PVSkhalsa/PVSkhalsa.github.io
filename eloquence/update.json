@@ -1,6 +1,6 @@
 {
-  "versionCode": 2612009,
-  "versionName": "26.12.9",
-  "whatsNew": "The update now stays inside the app. The app no longer has any fallback that opens Android's installer page. It downloads the update, checks that the file is a newer version of this app signed with this app's own key, and installs it through its own installer session. The only thing left outside the app is Android's one confirmation, which names PVS Eloquence TTS and cannot be removed by any app. If that confirmation closes, tap Confirm update in the popup to show it again. This installer only installs updates of PVS Eloquence TTS and nothing else. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1S0KrmhSiTByrMs1ZZjWkN5gEbZCNIt_8&export=download&confirm=t"
+  "versionCode": 2613000,
+  "versionName": "26.13.0",
+  "whatsNew": "This is a test update for checking the in-app installer. Nothing else changed: no feature, setting or fix is different from the previous version.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1bw6QoowOkyEzKscIOtUnoLHD_82OptCP&export=download&confirm=t"
 }
