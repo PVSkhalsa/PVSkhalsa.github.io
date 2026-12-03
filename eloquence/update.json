@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613003,
-  "versionName": "26.13.3",
-  "whatsNew": "Three changes. 1) Words like Gmail and GPay are now spoken with their first letter, as G mail and G Pay, instead of dropping it to mail and Pay. All-capital words such as GPA are still spelled out, and words in your own dictionary are left to the dictionary. 2) New setting Ignore SSML tags, above Language. It strips SSML or XML-like tags before dictionary processing, and is off by default. 3) At the 11 kHz setting the voice is now handed to the phone at 48 kHz, raised by the engine's own filter, so the phone no longer converts from 11 kHz, which is a likely cause of the occasional 8 kHz-like roughness. The sound and brightness stay the same. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1iMn3VI8bjX_ENyuL-a6nXmFSCVmy28z3&export=download&confirm=t"
+  "versionCode": 2613004,
+  "versionName": "26.13.4",
+  "whatsNew": "Fewer skipped lines when you swipe fast, especially with another speech engine in use. Before, every interrupted line made the engine shut down and start again, and with the phone busy that restart could fail and the line was dropped. Now the engine stays loaded when speech is cut off and is only restarted after a real failure, with one retry if a start fails. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1p7g_vY2uTa8oIP8Xx0pAOOsu0hoRzZ6M&export=download&confirm=t"
 }
