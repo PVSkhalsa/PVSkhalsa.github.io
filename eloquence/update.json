@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613000,
-  "versionName": "26.13.0",
-  "whatsNew": "This is a test update for checking the in-app installer. Nothing else changed: no feature, setting or fix is different from the previous version.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1bw6QoowOkyEzKscIOtUnoLHD_82OptCP&export=download&confirm=t"
+  "versionCode": 2613001,
+  "versionName": "26.13.1",
+  "whatsNew": "Tick sound fix. When a long text is read in pieces, the app now smooths the join between pieces over about 2 milliseconds, so the join no longer makes a tick. The app also gives its speaking thread audio priority and keeps the audio half a second ahead instead of 0.3 seconds, so a brief slowdown on the phone is less likely to starve playback and tick. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1pTlTeZCFQu2g0zbFGe8xcEOFV37T_RMe&export=download&confirm=t"
 }
