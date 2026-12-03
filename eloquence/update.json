@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613001,
-  "versionName": "26.13.1",
-  "whatsNew": "Tick sound fix. When a long text is read in pieces, the app now smooths the join between pieces over about 2 milliseconds, so the join no longer makes a tick. The app also gives its speaking thread audio priority and keeps the audio half a second ahead instead of 0.3 seconds, so a brief slowdown on the phone is less likely to starve playback and tick. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1pTlTeZCFQu2g0zbFGe8xcEOFV37T_RMe&export=download&confirm=t"
+  "versionCode": 2613002,
+  "versionName": "26.13.2",
+  "whatsNew": "Tick sound fix, part 2. The short pause the app puts at punctuation is digital silence, and the voice dropped to it in one step, which can make a tick. Now the voice dies away over a few thousandths of a second into the pause and eases back in after it. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1cmK8s4e9y17JlOir1IWSWAlRgSPHLmpp&export=download&confirm=t"
 }
