@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613006,
-  "versionName": "26.13.6",
-  "whatsNew": "The word Sikh is now spoken with a short i, as in ਸਿੱਖ, instead of like \"seek\". Sikhs and Sikhism follow the same way. A word you have added in your own dictionary still wins. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1WKN-CGDDr-gH-zvBpGW8-Gc2USspuEzw&export=download&confirm=t"
+  "versionCode": 2613007,
+  "versionName": "26.13.7",
+  "whatsNew": "New troubleshooting setting Level log, off by default. When on, it records the loudness and the text of the last 15 spoken lines on your phone, so a volume change can be found. Share level log sends it to an app you choose and Clear level log deletes it. The log includes the spoken text. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1VBUp0yk0RyUCJ1On-5EYQyFS9_4Ksnar&export=download&confirm=t"
 }
