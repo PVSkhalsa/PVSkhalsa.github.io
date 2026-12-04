@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613004,
-  "versionName": "26.13.4",
-  "whatsNew": "Fewer skipped lines when you swipe fast, especially with another speech engine in use. Before, every interrupted line made the engine shut down and start again, and with the phone busy that restart could fail and the line was dropped. Now the engine stays loaded when speech is cut off and is only restarted after a real failure, with one retry if a start fails. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1p7g_vY2uTa8oIP8Xx0pAOOsu0hoRzZ6M&export=download&confirm=t"
+  "versionCode": 2613005,
+  "versionName": "26.13.5",
+  "whatsNew": "New setting Audio optimization, below Output sample rate, with three choices: Balanced, Optimised for quality and Optimised for volume. Optimised for quality is the default and leaves the sound exactly as before. Balanced and Optimised for volume make the voice louder by a fixed amount, with a soft limiter so loud parts do not distort. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1FFwmU5PE-yhZjwNJU9J-VxHI0xaHuFiP&export=download&confirm=t"
 }
