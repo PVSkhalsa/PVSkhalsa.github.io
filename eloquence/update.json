@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613007,
-  "versionName": "26.13.7",
-  "whatsNew": "New troubleshooting setting Level log, off by default. When on, it records the loudness and the text of the last 15 spoken lines on your phone, so a volume change can be found. Share level log sends it to an app you choose and Clear level log deletes it. The log includes the spoken text. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1VBUp0yk0RyUCJ1On-5EYQyFS9_4Ksnar&export=download&confirm=t"
+  "versionCode": 2613008,
+  "versionName": "26.13.8",
+  "whatsNew": "Fixed the voice level dropping at or after an emoji. When a text contains an emoji, the voice is now kept at an even level through that text. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1pyWRpuveKJpnL4ZQ7xqqwY2_u3bNd2RE&export=download&confirm=t"
 }
