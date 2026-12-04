@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613005,
-  "versionName": "26.13.5",
-  "whatsNew": "New setting Audio optimization, below Output sample rate, with three choices: Balanced, Optimised for quality and Optimised for volume. Optimised for quality is the default and leaves the sound exactly as before. Balanced and Optimised for volume make the voice louder by a fixed amount, with a soft limiter so loud parts do not distort. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1FFwmU5PE-yhZjwNJU9J-VxHI0xaHuFiP&export=download&confirm=t"
+  "versionCode": 2613006,
+  "versionName": "26.13.6",
+  "whatsNew": "The word Sikh is now spoken with a short i, as in ਸਿੱਖ, instead of like \"seek\". Sikhs and Sikhism follow the same way. A word you have added in your own dictionary still wins. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1WKN-CGDDr-gH-zvBpGW8-Gc2USspuEzw&export=download&confirm=t"
 }
