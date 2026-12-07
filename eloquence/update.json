@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613011,
-  "versionName": "26.13.11",
-  "whatsNew": "Steady volume is stronger and steadier: it now holds the voice at one fixed level across words and lines, turning loud parts down and quiet parts up smoothly, in Optimised for quality, Balanced and Optimised for volume (balanced is a little louder than quality, volume is louder still). It stays On by default.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1mntjyL6vbZUAxSJDMou0oEEv96wre-3H&export=download&confirm=t"
+  "versionCode": 2613012,
+  "versionName": "26.13.12",
+  "whatsNew": "Steady volume is smoother: the level now changes gradually instead of in sudden steps, so a line no longer jumps loud and then suddenly drops, and loud parts should sound less boomy. Nothing else changed.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1yaLwGkDmh-iiaVNtU__mpaYeyUW8ONK5&export=download&confirm=t"
 }
