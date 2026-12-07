@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613009,
-  "versionName": "26.13.9",
-  "whatsNew": "1. New setting Steady volume (On by default) keeps the voice from dipping in level inside a line. 2. Speech rate, Pitch and Volume are now shown as disabled, and do not open, while their Force switch is Off. 3. With Force speech rate or Force pitch Off, the voice's own rate and pitch are used and TalkBack's rate and pitch changes are ignored.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1NdttPXmWErzxpcbaMRiGmGNuzV4f2Fb0&export=download&confirm=t"
+  "versionCode": 2613010,
+  "versionName": "26.13.10",
+  "whatsNew": "1. Force speech rate, Force pitch, Force volume and Force language now work like this: Off means the app that is speaking (TalkBack) controls it; On means Eloquence uses its own saved value. The rows are shown as disabled, and do not open, while their Force switch is Off. 2. Balanced and Optimised for volume no longer squash loud sounds, so they should not sound torn. 3. Steady volume stays On by default.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1l7PYeRNhGM0_ZM81tvFnJ5O7_WU_Gt6O&export=download&confirm=t"
 }
