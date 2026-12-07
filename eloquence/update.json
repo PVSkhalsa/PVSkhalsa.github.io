@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613008,
-  "versionName": "26.13.8",
-  "whatsNew": "Fixed the voice level dropping at or after an emoji. When a text contains an emoji, the voice is now kept at an even level through that text. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1pyWRpuveKJpnL4ZQ7xqqwY2_u3bNd2RE&export=download&confirm=t"
+  "versionCode": 2613009,
+  "versionName": "26.13.9",
+  "whatsNew": "1. New setting Steady volume (On by default) keeps the voice from dipping in level inside a line. 2. Speech rate, Pitch and Volume are now shown as disabled, and do not open, while their Force switch is Off. 3. With Force speech rate or Force pitch Off, the voice's own rate and pitch are used and TalkBack's rate and pitch changes are ignored.",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1NdttPXmWErzxpcbaMRiGmGNuzV4f2Fb0&export=download&confirm=t"
 }
