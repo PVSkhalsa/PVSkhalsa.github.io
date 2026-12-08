@@ -1,6 +1,6 @@
 (function(){
-  var year=document.getElementById('copyright-year');
-  if(year)year.textContent=String(new Date().getFullYear());
+  var footer=document.querySelector('.footer-bottom');
+  if(footer)footer.textContent='© 2025–'+new Date().getFullYear()+' PVS Khalsa. All rights reserved.';
 })();
 (function(){
   var btn=document.querySelector('.menu-toggle');
