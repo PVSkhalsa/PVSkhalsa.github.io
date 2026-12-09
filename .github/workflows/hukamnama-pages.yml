@@ -1,0 +1,49 @@
+name: Generate hukamnama redirect pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write page template
+        run: |
+          cat > /tmp/hukamnama-page.html <<'HTMLEOF'
+          <!doctype html>
+          <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="refresh" content="0;url=https://play.google.com/store/apps/details?id=com.pvskhalsa.app.sachkhandkirtan"><title>Daily Hukamnama __DATE__ - Sachkhand Kirtan</title><style>body{font:1.1rem/1.6 system-ui,sans-serif;margin:0;background:#faf7f2;color:#232323}main{max-width:38rem;margin:8vh auto;padding:1.5rem}h1{font-size:2rem;line-height:1.2}a{display:inline-block;padding:.8rem 1.2rem;border-radius:.5rem;background:#a8231a;color:white;font-weight:600;text-decoration:none}a:focus-visible{outline:3px solid #154b98;outline-offset:4px}p{margin:1.2rem 0}.note{font-size:.95rem;color:#505050}</style></head><body><main><h1>Daily Hukamnama __DATE__</h1><p role="status">Taking you to Sachkhand Kirtan on Google Play. If the app is already installed, you can open it there to read the Hukamnama.</p><p><a href="https://play.google.com/store/apps/details?id=com.pvskhalsa.app.sachkhandkirtan">Get Sachkhand Kirtan on Google Play</a></p><noscript><p>Use the Google Play link above to install or open the app, then return to this Hukamnama link.</p></noscript></main><script>location.replace("https://play.google.com/store/apps/details?id=com.pvskhalsa.app.sachkhandkirtan");</script></body></html>
+          HTMLEOF
+      - name: Generate one redirect page per date (2024-01-01 to 2033-12-31)
+        run: |
+          python3 - <<'PYEOF'
+          import datetime, os
+          tpl = open("/tmp/hukamnama-page.html", encoding="utf-8").read()
+          d = datetime.date(2024, 1, 1)
+          end = datetime.date(2033, 12, 31)
+          n = 0
+          while d <= end:
+              p = os.path.join("sachkhand-hukamnama", d.isoformat())
+              os.makedirs(p, exist_ok=True)
+              with open(os.path.join(p, "index.html"), "w", encoding="utf-8") as f:
+                  f.write(tpl.replace("__DATE__", d.isoformat()))
+              d += datetime.timedelta(days=1)
+              n += 1
+          with open(os.path.join("sachkhand-hukamnama", "index.html"), "w", encoding="utf-8") as f:
+              f.write(tpl.replace("__DATE__", ""))
+          print("generated", n, "date pages plus index")
+          PYEOF
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sachkhand-hukamnama
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Add sachkhand-hukamnama date redirect pages (2024-2033)"
+            git push
+          fi
