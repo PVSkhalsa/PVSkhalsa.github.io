@@ -7,6 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.pvskhalsa.app.sachkhandkirtan",
       "sha256_cert_fingerprints": [
+        "BC:F2:AE:F7:A3:54:0E:AC:F6:63:40:31:76:FA:83:33:1E:B5:26:34:36:5D:B8:FA:63:BB:B1:E8:1E:65:89:C8",
+        "A2:9F:91:52:B9:98:71:8B:07:86:3C:9E:48:3D:5B:F3:4D:F0:E0:41:E9:ED:42:CB:AB:BC:02:A6:97:24:8C:EA",
         "F5:49:3C:65:4C:3A:B7:D2:07:10:45:0C:DF:1C:23:A9:19:F2:88:4C:CE:80:37:7F:CF:4A:42:94:EF:D7:96:B0"
       ]
     }
