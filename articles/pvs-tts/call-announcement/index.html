@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Call announcement: hear who is calling, and how many times - PVS Khalsa</title><meta name="description" content="Set up the spoken call announcement: number, name or both, repeats, ringtone lowering, and caller-name setup."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Call announcement: hear who is calling, and how many times</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>A phone that rings silently in your pocket is a missed call. The call announcement speaks while the phone is ringing, so you know a call is arriving and, if you want, who it is from.</p>
+<h2>Where it is</h2>
+<p>Open the Announcement tab, then <strong>Call announcement</strong>. The page opens with Back and the title Call announcement.</p>
+<h2>Turning it on</h2>
+<p>The switch on the page is labelled <strong>Call announcement</strong>. It is off by default. While it is off, nothing is spoken and nothing runs in the background.</p>
+<p>The first time you turn it on, the app asks whether PVS TTS may run in the background. Choose Allow to continue, or Deny and the announcer turns itself off again. Nothing starts before you choose.</p>
+<p>After Allow, Android shows a quiet notification while the announcer runs. It appears in your notification list only if notifications are allowed for PVS TTS.</p>
+<h2>What it says</h2>
+<p>By default the announcement is a generic incoming-call message. To hear the caller's number or name, use <strong>What to announce</strong>:</p>
+<ul>
+<li><strong>Number only</strong></li>
+<li><strong>Name only</strong></li>
+<li><strong>Both (name and number)</strong></li>
+</ul>
+<p>Name only needs the caller-name setup described below. Without it, Android supplies no name, so the generic incoming-call message is spoken instead.</p>
+<h2>Repeating</h2>
+<p>Two controls decide how often the announcement repeats while the phone keeps ringing:</p>
+<ul>
+<li><strong>Announce how many times</strong>: 1 to 6.</li>
+<li><strong>Repeat after</strong>: 3, 4, 5, 6, 7, 8, 9 or 10 seconds, or <strong>Custom</strong>.</li>
+</ul>
+<p>Choosing Custom opens a field labelled <strong>Custom seconds, 1 to 120</strong> and a <strong>Save custom seconds</strong> button. Enter a whole number in that range; anything else is refused with a message.</p>
+<p>The repeat happens only while the phone is still ringing. The wait is counted from the end of one announcement to the start of the next.</p>
+<h2>Lowering the ringtone</h2>
+<p><strong>Lower the ringtone while the name is spoken</strong> is an On/Off switch. When on, the ringtone volume goes down while the announcement speaks and comes back when it is silent. When off, the ringtone is left alone.</p>
+<p>This helps when the ringtone is loud enough to drown out the voice, which is common on a phone carried in a bag.</p>
+<h2>Caller names</h2>
+<p>The page shows the state of the caller-name setup:</p>
+<ul>
+<li><strong>Caller-name setup: ready</strong> or <strong>off or incomplete</strong>.</li>
+<li><strong>Phone state access: allowed</strong> or <strong>not allowed yet</strong>.</li>
+</ul>
+<p>A <strong>Caller-name setup</strong> button opens the setup page. The setup is optional and remains off until you enable it; it is explained in its own article.</p>
+<p>The line under the button is worth reading before you start: the setup explains Contacts access and replacing your Caller ID or spam app before asking Android, and Cancel asks for neither. The app does not read call history, does not upload anything, does not block or silence calls, and does not replace your dialer.</p>
+<h2>Permissions</h2>
+<p>Turning the announcement on asks for phone state access, which tells PVS TTS that a call is ringing. If you refuse it, the call announcement stays off and the app says so.</p>
+<p>On Android 13 and later, the notification permission may also be requested, so the running notice can appear.</p>
+<h2>The last result line</h2>
+<p>At the bottom of the page, <strong>Last result</strong> tells you what happened the last time the announcer ran. If it says nothing has been spoken yet, the announcer has not fired since it was turned on.</p>
+<h2>What the announcement cannot do</h2>
+<ul>
+<li>It cannot block, reject or silence a call.</li>
+<li>It cannot announce a call from a private or hidden number by name, because there is no number to match.</li>
+<li>It cannot speak a name for a contact that cannot be matched, or when Contacts access is denied.</li>
+</ul>
+<p>In all of those cases the generic incoming-call announcement is used, so you still know a call is arriving.</p>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

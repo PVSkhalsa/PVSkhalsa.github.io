@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Other configuration: how emoji, punctuation, numbers and scripts are spoken - PVS Khalsa</title><meta name="description" content="The six categories that decide which language speaks emoji, signs, numbers and text in each script."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Other configuration: how emoji, punctuation, numbers and scripts are spoken</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>A screen reader does not only read words. It also meets emoji, punctuation marks, numbers, and text in scripts that several languages share. The Other configuration page decides which language speaks each of those, separately from your main voice setup.</p>
+<p>Open Home and choose the <strong>Other configuration</strong> sub-button.</p>
+<h2>The six categories</h2>
+<p>The page lists six buttons. Each opens a panel with a language choice:</p>
+<ul>
+<li><strong>Emoji</strong></li>
+<li><strong>Punctuation</strong></li>
+<li><strong>Numbers</strong></li>
+<li><strong>Latin-script language</strong></li>
+<li><strong>Cyrillic-script language</strong></li>
+<li><strong>Non-Latin language</strong></li>
+</ul>
+<p>Only one panel is open at a time. Press a category again to close it.</p>
+<h2>The language choice</h2>
+<p>Inside a panel there is one control, <strong>Default language</strong>. It lists "Follow the text" plus every language your engines report, and starts at English.</p>
+<ul>
+<li><strong>Follow the text</strong> means the item is spoken using the language and voice of the words around it. An emoji inside a Punjabi sentence is spoken in Punjabi.</li>
+<li><strong>A fixed language</strong>, for example English, means that category is always spoken in that language, whatever the surrounding text is.</li>
+</ul>
+<p>The panel then explains that the category is spoken with that language's Voices page settings: engine, voice, speed, pitch and volume all follow the Voices page, including changes you make there later. There is no separate voice setup inside a category.</p>
+<h2>Why English is the default</h2>
+<p>Emoji and sign names come from Unicode's CLDR data, which provides short spoken names in many languages. English is the most complete and the most familiar for most users, so it is the starting choice. You can change it per category: many people keep emoji in English and let numbers follow the text.</p>
+<p>If you choose a language that has no bundled name data, the app says: "No bundled names for this language. Unnamed items are passed to the selected engine; pronunciation depends on that engine." At the bottom of the page, the app lists exactly which of your languages have name data and which do not.</p>
+<h2>The Punctuation category is special</h2>
+<p>Inside Punctuation you get two extra controls, above the language choice:</p>
+<ul>
+<li><strong>Punctuation to read</strong>: All, Most, Some, None or Custom.</li>
+<li><strong>Numbers to read</strong>: All, Most, Some or None.</li>
+</ul>
+<p>Both are explained in their own articles. They live here because punctuation is the category they belong to, not as separate settings.</p>
+<h2>When categories apply</h2>
+<p>The page states the rule: category choices apply in Auto and Mix modes. A Custom mode keeps its own selected engine, so the categories' language choices matter only for how the text is split.</p>
+<p>Changing a category language never changes your Voices page setup. It only decides which language's setup is used for that kind of item.</p>
+<h2>What changed over time</h2>
+<p>Older versions of PVS TTS let each category have its own engine, voice, speed, pitch and volume. That was removed: a category now uses the ordinary setup for its language, which is simpler and avoids the same language sounding different in two places.</p>
+<p>Setups saved by older versions inside categories are still stored but are no longer applied. If a category sounds different after an update, this is why, and the fix is to adjust that language on the Voices page.</p>
+<h2>A practical setup</h2>
+<ul>
+<li><strong>Emoji</strong>: English, so the names are short and familiar.</li>
+<li><strong>Punctuation</strong>: English, so marks are named the same way in every language.</li>
+<li><strong>Numbers</strong>: Follow the text, so numbers in a Punjabi sentence are spoken by the Punjabi voice.</li>
+<li><strong>Latin-script language</strong>: your main reading language, usually English.</li>
+<li><strong>Cyrillic-script language</strong>: Russian, or whichever Cyrillic language you read.</li>
+<li><strong>Non-Latin language</strong>: the language you read most in a shared script, for example Hindi for Devanagari.</li>
+</ul>
+<p>Then read a mixed page and adjust only what sounds wrong.</p>
+<h2>The last line of the page</h2>
+<p>At the bottom, the page names the data source: emoji and symbol names use Unicode CLDR, under the Unicode licence. Below that, it shows the last emoji or sign result, which is useful when a particular character came out wrong and you want to know which path it took.</p>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

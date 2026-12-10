@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Adding and removing languages - PVS Khalsa</title><meta name="description" content="Control which languages PVS TTS offers voices for, using the Add language list, search and the Done button."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Adding and removing languages</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>PVS TTS only sets up voices for languages you have turned on. The Add language page is where that list is kept. It is a short page, but the Done and Back buttons behave differently, and knowing which does what saves a lot of confusion.</p>
+<h2>Where to find it</h2>
+<p>Open Home, choose Voices, then press <strong>Add language</strong>. The page opens as a full screen with a Back button and the title Add languages.</p>
+<p>You meet the same list during the first setup, after the welcome screen. The setup asks for at least two languages before you can continue.</p>
+<h2>What the page lists</h2>
+<p>The page shows every language reported by the installed engines on your phone, with a count at the top such as "48 languages found, 45 selected".</p>
+<p>Each language is a checkbox:</p>
+<ul>
+<li>A tick means the language is on.</li>
+<li>No tick means it is off.</li>
+<li>A language that already has a saved voice setup shows "✓ set up" after its name, so you can tell at a glance which ones you have configured.</li>
+</ul>
+<p>Above the list are three buttons:</p>
+<ul>
+<li><strong>Select all</strong> turns every language on.</li>
+<li><strong>Deselect all</strong> turns every language off.</li>
+<li><strong>Invert selection</strong> swaps the ticks and the blanks in one step.</li>
+</ul>
+<p>Below them is a search field. Type part of a language name to filter the list. Filtering never loses a tick you already made, and it does not move your focus away.</p>
+<h2>How the ticks take effect</h2>
+<p>This is the part worth remembering.</p>
+<ul>
+<li>Ticks are applied when you press <strong>Done</strong> at the bottom of the page.</li>
+<li>Pressing <strong>Back</strong>, either the button at the top or the phone's Back, leaves the list exactly as it was before you opened the page.</li>
+</ul>
+<p>So the page is safe to explore. You can tick and untick, change your mind, and leave with Back knowing nothing changed. Press Done only when you mean it.</p>
+<p>The Done button is pinned at the bottom, above Android's navigation bar, while the list scrolls. A screen reader describes it as "Done. Applies the selected languages and returns to the previous screen."</p>
+<h2>What turning a language off does</h2>
+<p>Turning a language off removes it from the Voices page, so it no longer appears there and you cannot open its setup. It does not delete the setup you had already saved for it. If you turn the language back on later, your saved engine, voice, speed, pitch and volume are still there.</p>
+<p>Turning a language off does not stop PVS TTS from speaking that language when text arrives in it. The language routing still works; the app falls back to whatever setup exists for that script, or to the engine default. The difference is that you can no longer edit that language's voice from the Voices page.</p>
+<h2>When an engine does not report its languages</h2>
+<p>If some engines did not report their language lists, the page says: "Some engines did not report languages. Use Scan in the top toolbar to try again."</p>
+<p>Press <strong>Scan</strong> in the top bar. PVS TTS re-reads every installed engine and rebuilds the list. This is also worth doing after installing or updating an engine.</p>
+<p>If the list is completely empty, the page explains that no languages were found and asks you to install a text-to-speech engine, then press Scan.</p>
+<h2>Languages with no name data</h2>
+<p>Emoji, punctuation and number names come from Unicode's CLDR data, which is bundled for a long list of languages. If you choose a category language that has no bundled names, the app says so and passes the unnamed items to the engine instead. The Voices page is not affected: every language the engines report can still be spoken.</p>
+<h2>A sensible list</h2>
+<p>Most people do well with a short list: the languages they actually read, plus any language their messages arrive in. A long list of forty languages makes the Voices page slow to move through with a screen reader, and most of those languages will never be used.</p>
+<p>You can always add more later. Nothing is lost by keeping the list tight.</p>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

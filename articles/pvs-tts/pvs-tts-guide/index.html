@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PVS TTS: the complete guide - PVS Khalsa</title><meta name="description" content="What the PVS TTS Android app is, what every screen does, and how its features fit together."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>PVS TTS: the complete guide</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>PVS TTS is a free text-to-speech engine for Android. It does not make voices of its own. It takes the text that other apps ask to be spoken, and passes each part to the text-to-speech engines already installed on your phone, using the engine and voice you chose for that language.</p>
+<p>This article is the overall map of the app. Every feature also has its own detailed article in this set.</p>
+<h2>Who it is for</h2>
+<p>PVS TTS is made for blind and low-vision users first, and built to work with a screen reader such as TalkBack. Sighted users can use it in the same way. The app interface is in English.</p>
+<p>A text-to-speech engine (often shortened to TTS) is the part of Android that turns written words into spoken audio. Your phone usually has one, for example Google Text-to-Speech. A screen reader, a reading app or a navigation app does not speak by itself; it sends the words to whichever engine is set as the phone's default.</p>
+<h2>Why it exists</h2>
+<p>Most phones use one engine for every language. If that engine is weak in one language, the whole phone sounds wrong in that language. PVS TTS lets you choose a different engine and a different voice for each language, then appear to Android as a single engine. Punjabi can use one voice, Hindi another, English another, and the rest of the phone does not need to know.</p>
+<h2>How it works, in plain steps</h2>
+<ol>
+<li>Android asks PVS TTS to speak some text.</li>
+<li>PVS TTS looks at the writing system of the text. Gurmukhi letters mean Punjabi. Devanagari letters mean Hindi, Marathi, Nepali or Sanskrit. Arabic letters mean Urdu, Arabic, Persian, Pashto or Sindhi. Latin letters are handled by the language you set for Latin-script text.</li>
+<li>Each part goes to the engine and voice you saved for that language, at the speed, pitch and volume you saved for it.</li>
+<li>The audio is played back as the app's speech.</li>
+</ol>
+<p>All of this happens on your phone. PVS TTS does not ask for the Android internet permission, so the app itself cannot send anything anywhere.</p>
+<h2>The three tabs</h2>
+<p>The app has three tabs at the bottom: Home, Announcement and Settings. The top bar always shows the app name, a Scan button and the More options menu.</p>
+<p><strong>Home</strong> holds your speaking setup. It has three sub-buttons: Mode, Voices and Other configuration.</p>
+<p><strong>Announcement</strong> holds the optional spoken announcements: incoming calls, battery level and clock time. All of them are off until you turn one on.</p>
+<p><strong>Settings</strong> shows a list of setting names. Each name opens its own page, and the Back button returns to the list.</p>
+<p>The first time you open the app, a welcome screen asks you to read the privacy policy, tick the languages you want to use, and press Done. You can restore an earlier settings backup from that same welcome screen.</p>
+<h2>Speaking modes</h2>
+<p>Auto mode tries one engine for the whole text. If a single installed engine can read every language present in the text, that engine reads all of it. Otherwise the text is split by language.</p>
+<p>Mix mode always splits the text by language, and speaks each part with the engine and voice set up for that language.</p>
+<p>A Custom mode locks one engine that you choose for everything. If that engine does not support a language, the app reports it instead of quietly handing the text to a different engine. You can save more than one Custom mode, each with its own name.</p>
+<p>There is also a Quick Settings tile named PVS TTS mode that switches between Auto, Mix and your saved Custom modes with one tap from the notification shade.</p>
+<h2>Voices for each language</h2>
+<p>On Home, open Voices. Each language you have turned on appears as a button, with a tick when it is set up. Open a language to choose:</p>
+<ul>
+<li>the engine that speaks it,</li>
+<li>the voice inside that engine,</li>
+<li>speed, pitch and volume, saved as you change them,</li>
+<li>and a Test button that speaks a sample with the current settings.</li>
+</ul>
+<p>Speed runs from 0.25x to 5.00x. Pitch runs from 0.25x to 2.00x. Volume runs from 0 to 100 percent. Every Speed slider has an Extended speed switch that changes the slider to a 25 to 500 percent scale, for users who want the whole range in front of them.</p>
+<p>Only languages you tick appear here. Use Add language on the Voices page to change the list. Done applies the change; Back leaves the previous selection as it was.</p>
+<h2>Emoji, punctuation, numbers and scripts</h2>
+<p>Home, Other configuration, has six categories: Emoji, Punctuation, Numbers, Latin-script language, Cyrillic-script language and Non-Latin language. Each category can be spoken in a fixed language of your choice, or follow the language of the text around it. The default is English.</p>
+<p>Inside the Punctuation category there are two separate choices. Punctuation to read decides which signs are named: All, Most, Some, None, or Custom with a checkbox for each sign. Numbers to read decides which signs inside numbers are named, separately from ordinary punctuation. A decimal point is always spoken as point, and a plus sign is always spoken as plus.</p>
+<h2>Speech rules that always apply</h2>
+<p>A few rules work without any setting:</p>
+<ul>
+<li>Mobile phone numbers are spoken one digit at a time, with no double or triple grouping, however they are written. OTPs, PINs, dates and amounts keep their ordinary reading.</li>
+<li>The plus sign is always spoken as plus, even when punctuation is set to None.</li>
+<li>At sign is spoken as at everywhere, including in email addresses.</li>
+<li>The word PVSKhalsa written without a space is spoken as P V S Khalsa.</li>
+</ul>
+<h2>Text reading and the pronunciation dictionary</h2>
+<p>Settings, Text reading, holds the optional text rules: web links, dates with slashes, a dash between numbers, large numbers and the audio channel. It also holds the pause lengths after a comma, a full stop and a new line. Every choice starts at today's behaviour, so nothing changes until you pick something.</p>
+<p>Settings, Pronunciation dictionary, lets you type a word and how it should be said. The replacement applies only when the word stands alone, in any capital or small letters, and only to what is spoken. Your written text is never changed.</p>
+<p>Settings, Language speed and pitch, gives each language its own speed and pitch multiplier on top of the voice's own settings, for example Punjabi a little slower than English.</p>
+<h2>Announcements</h2>
+<p>The Announcement tab has three announcers, each on its own page:</p>
+<ul>
+<li><strong>Call announcement</strong> speaks when a call arrives. You can choose whether it says the number, the name, or both, how many times it repeats, and whether the ringtone is lowered while it speaks.</li>
+<li><strong>Battery announcer</strong> speaks the battery level at set levels, when a charger is connected and when the battery is full.</li>
+<li><strong>Time announcer</strong> speaks the clock time every 5, 10, 30 or 60 minutes, or at a custom interval you set.</li>
+</ul>
+<p>Caller names need a separate setup: Contacts access and Android's Caller ID role. Without it, the call announcement still says the generic incoming-call message.</p>
+<p>Every announcer is off by default. Turning one on first asks whether PVS TTS may run in the background, and nothing starts unless you choose Allow.</p>
+<h2>Settings</h2>
+<p>Settings has seven entries, each on its own page:</p>
+<ul>
+<li><strong>Route TalkBack to Phone Speaker</strong> plays a screen reader's speech on the phone speaker while a Bluetooth speaker stays connected for music. A tone test checks whether it works on your phone.</li>
+<li><strong>Background notification</strong> shows a small "PVS TTS working" notice only while speech is running.</li>
+<li><strong>Keep PVS TTS running</strong> opens your phone maker's auto-start page and Android's battery optimisation page.</li>
+<li><strong>Speech engine diagnostics</strong> shares a technical TXT report, and shows a preview of it.</li>
+<li><strong>Text reading</strong> holds the text rules and pause lengths.</li>
+<li><strong>Pronunciation dictionary</strong> holds your word replacements.</li>
+<li><strong>Language speed and pitch</strong> holds the per-language multipliers.</li>
+</ul>
+<h2>Profiles</h2>
+<p>A profile gives one app its own voice setup. Add a profile for a messaging app, for example, and set its language, engine and voice without touching your main setup.</p>
+<p>Automatic profiles, when turned on, applies the profile of the app you have open even while your screen reader is speaking. It needs Android's Usage access, which tells PVS TTS which app is open and when, not what the app shows. You grant and remove that access yourself in Android settings.</p>
+<h2>More options</h2>
+<p>The menu holds Share app, Profiles, System TTS settings, Back up settings, Restore settings, Credits, Contact us, Join us, What's New, About and Tutorials. Every page opened from the menu has a Back button.</p>
+<p>Contact us opens a form. Submit builds an editable email draft to the support address with a technical report in the body. Nothing is sent until you send it yourself.</p>
+<h2>Backup</h2>
+<p>Back up settings saves a ZIP file holding your preferences. It is not encrypted, so keep it private. Restore settings brings a backup back, and Undo last restore returns you to the settings you had just before the last restore. Automatic backup can keep one current backup file in a folder you choose, rewritten when your settings change and after an update.</p>
+<h2>Privacy in one paragraph</h2>
+<p>PVS TTS does not ask for the internet permission. There are no accounts, no ads and no analytics. Settings stay on your phone, and Android's own backup is switched off for this app. Information leaves the phone only when you choose to send a support or crash-report email. The privacy policy is at <a href="https://pvskhalsa.in/pvs-tts-privacy-policy/">https://pvskhalsa.in/pvs-tts-privacy-policy/</a>.</p>
+<h2>What you need</h2>
+<ul>
+<li>An Android phone running Android 8.0 or later.</li>
+<li>At least one other text-to-speech engine installed, for example Google Text-to-Speech. PVS TTS has no voices of its own, so it needs at least one engine to borrow.</li>
+<li>Android 10 or later for caller names.</li>
+<li>Android 12 or later for exact timing of the time announcer, and Android 13 or later for the notification permission.</li>
+</ul>
+<p>Which languages and voices are available depends entirely on the engines you have installed. PVS TTS reads the list of languages each engine reports. If an engine reports nothing, the app says so and asks you to scan again.</p>
+<h2>Good to know</h2>
+<ul>
+<li>Pressing Back on the main screen asks "Do you want to exit?" first, so the app never closes by accident.</li>
+<li>After a crash, the next launch offers to send a short crash report by email. The report holds error categories and app locations, not the text you were reading.</li>
+<li>Google Play may show a rating request. PVS TTS asks at most once a day, only after some days of use and only while nothing is speaking. Google decides whether the card actually appears.</li>
+<li>Updates come through Google Play. The app can offer the Play update flow, and it never resets your settings.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li>Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></li>
+<li>Privacy policy: <a href="https://pvskhalsa.in/pvs-tts-privacy-policy/">https://pvskhalsa.in/pvs-tts-privacy-policy/</a></li>
+<li>Support email: support@pvskhalsa.in</li>
+<li>Website: <a href="https://pvskhalsa.in">https://pvskhalsa.in</a></li>
+</ul>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

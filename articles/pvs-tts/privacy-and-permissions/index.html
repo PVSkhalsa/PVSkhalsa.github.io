@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy and permissions: what PVS TTS can and cannot do - PVS Khalsa</title><meta name="description" content="Every Android permission the app declares, what each one is for, and what stays on your phone."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Privacy and permissions: what PVS TTS can and cannot do</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>A text-to-speech engine sees everything your screen reader reads. That makes its privacy behaviour worth reading properly, not skimming.</p>
+<p>This article describes what the app is built to do. The formal statement is the privacy policy at <a href="https://pvskhalsa.in/pvs-tts-privacy-policy/">https://pvskhalsa.in/pvs-tts-privacy-policy/</a>, which is the document that counts.</p>
+<h2>The first fact: no internet permission</h2>
+<p>PVS TTS does not declare Android's internet permission. Without it, the app itself cannot open a network connection, so it cannot upload anything, and no analytics or advertising library could work inside it.</p>
+<p>There are no accounts, no ads and no tracking code.</p>
+<p>Two things sit outside that sentence, and both are worth understanding:</p>
+<ul>
+<li><strong>The engines you choose are separate apps.</strong> If you pick an online voice, that engine may send text to its own servers. PVS TTS cannot see or control that. Read the privacy policy of each engine you use.</li>
+<li><strong>Google Play does its own work.</strong> Update checks and the in-app review card are handled by the Play Store app, not by PVS TTS.</li>
+</ul>
+<h2>What stays on your phone</h2>
+<p>Your settings: the speaking mode, the language and voice for each language, the list of engines found, the announcement settings, your profiles, and your dictionary.</p>
+<p>A short note about how the last request was routed, holding counts and times rather than the spoken text.</p>
+<p>Your written text is never stored as a history. When another app asks PVS TTS to speak, the text is processed on the phone and handed to the engine you chose.</p>
+<p>Android's own backup is switched off for this app, so it does not ask Android to copy your data to a cloud account. Removing the app deletes its data, and Android's Clear storage setting does the same.</p>
+<h2>The permissions the app declares</h2>
+<p>The app declares these permissions in its manifest:</p>
+<p><strong>POST_NOTIFICATIONS</strong>: shows the "PVS TTS working" notice and the announcements' notice. You can refuse it, and speech still works.</p>
+<p><strong>FOREGROUND_SERVICE and FOREGROUND_SERVICE_SPECIAL_USE</strong>: let speech and the announcements keep running while the app is closed, with a visible notification.</p>
+<p><strong>READ_PHONE_STATE</strong>: used only if you turn on the call announcement, to know that a call is arriving. Without it the call announcement stays off.</p>
+<p><strong>READ_CONTACTS</strong>: used only if you set up caller names, to match an incoming number to a saved name on the phone. The name is used for that announcement and then discarded. Nothing is uploaded or saved.</p>
+<p><strong>SCHEDULE_EXACT_ALARM</strong>: used only by the time announcer, so announcements land on the exact minute. On Android 12 and later you grant it yourself, and the app works without it.</p>
+<p><strong>RECEIVE_BOOT_COMPLETED</strong>: starts your turned-on announcements again after the phone restarts.</p>
+<p><strong>PACKAGE_USAGE_STATS</strong> (Usage access): used only when Automatic profiles is on, to see which app is open so it can speak with that app's profile. Each check is used at that moment only. You grant and revoke it in Android settings.</p>
+<p>The app does not request call log, SMS, location, microphone or camera permissions.</p>
+<h2>When information leaves the phone</h2>
+<p>Only when you choose to send it.</p>
+<ul>
+<li><strong>Contact us</strong> builds an email draft you review and send yourself.</li>
+<li><strong>Share diagnostics</strong> shares a TXT report through Android's share sheet, after showing you a preview.</li>
+<li><strong>A crash report</strong> opens as an email draft on the next launch, and only if you send it.</li>
+</ul>
+<p>All three leave out the text you were reading, your dictionary words, and device identifiers.</p>
+<h2>What the app cannot do</h2>
+<ul>
+<li>It cannot read your screen. It receives the text an app chooses to send to the speech engine, nothing more.</li>
+<li>It cannot record audio. No microphone permission is declared.</li>
+<li>It cannot block or silence calls, even when it holds the Caller ID role.</li>
+<li>It cannot see what you do in other apps when Usage access is off.</li>
+</ul>
+<h2>Good practice for the user</h2>
+<ul>
+<li>Choose engines you trust, especially online voices.</li>
+<li>Keep your settings backup private; it is a ZIP file that is not encrypted.</li>
+<li>Review a draft before you send it. A support email is a deliberate act.</li>
+</ul>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

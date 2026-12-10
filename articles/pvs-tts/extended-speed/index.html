@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Extended speed: the 25 to 500 percent slider - PVS Khalsa</title><meta name="description" content="Turn on Extended speed beside any Speed slider to work in whole percentages, from 25 to 500, without changing your saved speed."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Extended speed: the 25 to 500 percent slider</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>Screen reader users often think about speech speed in percentages, not multipliers. "Read at 250 percent" is easier to picture than "1.50x". Extended speed changes the Speed slider so it works in whole percentages, while the audio range stays exactly the same.</p>
+<h2>Where the switch is</h2>
+<p>Every Speed control in the app has the switch beside it, labelled <strong>Extended speed (slider up to 500%)</strong>. That includes:</p>
+<ul>
+<li>each language's voice panel on the Voices page,</li>
+<li>each language inside a profile,</li>
+<li>each announcement page that has its own voice settings,</li>
+<li>and the Language speed and pitch page's per-language speed choices (which use fixed steps rather than a slider).</li>
+</ul>
+<p>The switch is remembered separately for each panel. Turning it on for Punjabi does not turn it on for English, and turning it on in a profile does not change the main Voices page.</p>
+<h2>What changes when it is on</h2>
+<p>With the switch off, the Speed slider is the standard one. It runs from 0.25x to 5.00x, with 1.00x sitting at the announced 20 percent.</p>
+<p>With the switch on, the slider becomes a direct percentage scale from 25 to 500:</p>
+<ul>
+<li>25 means 0.25x, the slowest.</li>
+<li>100 means 1.00x, the voice's normal speed.</li>
+<li>200 means 2.00x, twice as fast.</li>
+<li>500 means 5.00x, the fastest the app sends to an engine.</li>
+</ul>
+<p>The text above the slider shows both forms while Extended speed is on, for example "Speed: 1.50x (150%)". TalkBack announces the slider position as a percentage, which now matches the value you care about.</p>
+<h2>Your saved speed does not change</h2>
+<p>This is the important part. Turning the switch on does not speed anything up or slow anything down. The stored speed value stays the same; only the scale you are looking at changes.</p>
+<p>If a voice was set to 1.50x with the standard slider, it is still 1.50x after you turn Extended speed on. The slider now sits at 150 instead of somewhere in the upper half of a 0 to 100 scale.</p>
+<p>That means the switch is safe to use as a preference. Turn it on if you think in percentages. Turn it off if you prefer the original slider. Nothing about the sound changes either way.</p>
+<h2>Why the range is the same</h2>
+<p>PVS TTS sends speeds to the engine between 0.25x and 5.00x in both modes. The extended slider is a different way of expressing the same range, with finer control at ordinary speeds and a percentage reading that matches how many people describe speech.</p>
+<p>Engines themselves differ. Some speak at 5.00x without distortion; others start to smear words past 2.00x or 3.00x. The slider sets what PVS TTS asks for; the engine decides how it sounds.</p>
+<h2>Step by step</h2>
+<ol>
+<li>Open Home, Voices, and open a language.</li>
+<li>Find the Speed section and turn on <strong>Extended speed (slider up to 500%)</strong>.</li>
+<li>Adjust the slider. The text above it shows the multiplier and the percentage together.</li>
+<li>Press Test to hear the result with the current voice.</li>
+<li>Turn the switch off again if you prefer the older slider. Your speed is unchanged.</li>
+</ol>
+<h2>When to leave it off</h2>
+<p>If you already have a speed you like and you never think about percentages, leave the switch off. The standard slider puts most of its travel in the useful 1.00x to 5.00x range, which some people find quicker to adjust with a screen reader.</p>
+<p>If you have ever wanted to say "make it 200 percent" and get exactly that, turn it on.</p>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

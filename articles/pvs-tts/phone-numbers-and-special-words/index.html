@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phone numbers, the plus sign and the word PVSKhalsa - PVS Khalsa</title><meta name="description" content="The speech rules that work without any setting: mobile numbers digit by digit, plus spoken as plus, and PVSKhalsa split correctly."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Phone numbers, the plus sign and the word PVSKhalsa</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>Some speech rules in PVS TTS have no setting. They exist because a wrong reading of a number or a name can cost a user real money or real embarrassment. This article explains what they do and, just as usefully, what they leave alone.</p>
+<h2>Mobile numbers are spoken one digit at a time</h2>
+<p>A mobile number is read digit by digit, with no "double" or "triple" grouping and no spoken word for the spaces.</p>
+<p>The number 9781907100 is read as "nine seven eight one nine zero seven one zero zero", not "nine billion seven hundred and eighty-one million...".</p>
+<p>Spaces, dashes and brackets inside the number are treated as short pauses, never spoken as words. So +91 97819 07100 still reads as a run of digits.</p>
+<h3>What counts as a mobile number</h3>
+<p>The rule is kept narrow on purpose, so ordinary numbers never change:</p>
+<ul>
+<li>With a plus sign or a 00 country prefix: 10 to 15 digits, which covers international mobile numbers.</li>
+<li>Without a prefix: exactly 10 digits starting with 6, 7, 8 or 9 (the Indian mobile shape), 11 digits with a leading 0, or 12 digits starting with 91.</li>
+<li>Written bare, or with spaces, dashes or brackets between groups.</li>
+</ul>
+<h3>What is deliberately left alone</h3>
+<ul>
+<li>OTPs, PINs and other short codes under ten digits.</li>
+<li>Dates, times, decimals, versions, amounts, account and card numbers.</li>
+<li>A 12-digit run grouped exactly 4-4-4, which is the Aadhaar shape.</li>
+<li>A digit run touching a letter, digit, dot, slash, colon, at sign or equals sign at either end, because that run belongs to something else, such as a date-time, a decimal, a version, an identifier or a link.</li>
+</ul>
+<h3>Labels that stop the rule</h3>
+<p>Real messages name what the digits are. If a label such as OTP, code, PIN, passcode, password, verification, order, account, card, amount, balance, ticket, booking, PNR, price or total appears within two words before the number, the number keeps its ordinary reading.</p>
+<p>The same applies to unit words after the number, such as views, likes, subscribers, kg, km, minutes, percent, lakh or crore.</p>
+<p>These labels are recognised in English, Punjabi, Hindi and Urdu, because that is how people actually write them.</p>
+<h3>The known limit</h3>
+<p>The label check works in those four languages. In other scripts a number that follows a code label may still be read digit by digit. It is a small risk, and it only affects numbers of ten digits or more.</p>
+<h2>The plus sign is always plus</h2>
+<p>Wherever a plus sign appears, PVS TTS says "plus". Inside a number, at the start of a number, at the end of a number, or in ordinary text. This holds even when Punctuation to read is set to None or Some.</p>
+<p>That matters for phone numbers with country codes and for arithmetic. It is one of the few rules that ignores your punctuation setting, and it is deliberate.</p>
+<h2>At sign is always at</h2>
+<p>At sign is spoken as "at" everywhere, including in email addresses, even when punctuation is set to None. An email address is always read in full: name at gmail dot com.</p>
+<h2>PVSKhalsa is spoken as P V S Khalsa</h2>
+<p>The brand name is often written without a space. Left to an engine, "PVSKhalsa" comes out as an unrecognisable jumble. PVS TTS recognises the exact token and hands the engine "P V S Khalsa" instead.</p>
+<p>The match is exact and case sensitive, and only on its own: if a letter or digit touches it on either side, it is part of a longer identifier and is left alone.</p>
+<h2>The written text is never changed</h2>
+<p>Every rule in this article works on the copy of the text that is sent to the speech engine. The text in the app you are reading, the message you are composing, the document you are editing: none of it is modified. If you copy a phone number out of a message, you get the number exactly as written.</p>
+<h2>When a rule gets it wrong</h2>
+<p>Two things help:</p>
+<ul>
+<li><strong>Share diagnostics</strong> from Settings, Speech engine diagnostics produces a report of what happened during speech, without the spoken text. It shows which path a request took, which is useful when a number was read in an unexpected way.</li>
+<li><strong>The pronunciation dictionary</strong> lets you override a word you hear wrongly. It works on whole words only, so it cannot rewrite a number, but it can fix a name.</li>
+</ul>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

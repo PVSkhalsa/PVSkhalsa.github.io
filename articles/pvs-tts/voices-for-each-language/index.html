@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voices for each language: engine, voice, speed, pitch and volume - PVS Khalsa</title><meta name="description" content="Set up how each language sounds, and test it, from the Voices page."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Voices for each language: engine, voice, speed, pitch and volume</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>The Voices page is where each language gets its sound. This is the page most people come back to, because a voice that is too fast or too deep is the difference between comfortable listening and hard work.</p>
+<p>Open Home, then choose the Voices sub-button.</p>
+<h2>What the page shows</h2>
+<p>At the top, a line explains that every change is saved as you make it, and that opening a language shows its engine, voice, speed, pitch and volume.</p>
+<p>Below that are two buttons and then one button per language:</p>
+<ul>
+<li><strong>Add language</strong> opens the list of languages you can turn on or off.</li>
+<li><strong>Find language</strong> opens a searchable list of the languages already on, so you can jump straight to one without scrolling.</li>
+<li>Each language is a button with its name. A tick after the name means that language already has a saved setup.</li>
+</ul>
+<p>A screen reader reads a language button with its state, for example "Punjabi, set up, collapsed".</p>
+<h2>Opening a language</h2>
+<p>Press the language button to open its panel. Press it again to close it.</p>
+<p>Inside the panel:</p>
+<ol>
+<li><strong>Engine</strong>: a list of the installed engines that report this language. If none do, the page says so and suggests pressing Scan in the top bar after installing one.</li>
+<li><strong>Voice</strong>: the voices that engine offers for this language, plus "Engine default" if you would rather let the engine decide. A voice that needs the internet is marked "(online)".</li>
+<li><strong>Speed</strong>: a slider. Speed 1.00x is the voice's normal speed. 2.00x is twice as fast, 0.50x is half speed. The range is 0.25x to 5.00x.</li>
+<li><strong>Extended speed (slider up to 500%)</strong>: an On/Off switch beside the slider, explained in its own article.</li>
+<li><strong>Pitch</strong>: a slider from 0.25x to 2.00x. 1.00x is the voice's normal pitch.</li>
+<li><strong>Volume</strong>: 0 to 100 percent, applied to the speech PVS TTS plays.</li>
+<li><strong>Test</strong>: speaks a sample sentence in this language with the current settings, so you can hear the result before you rely on it.</li>
+</ol>
+<h2>How the sliders read</h2>
+<p>TalkBack announces a slider's position as a percentage. PVS TTS arranges the Speed slider so that the normal speed, 1.00x, sits at the announced 20 percent, which is where most people expect the middle of a slider to be. The lower part of the slider, 0 to 20 percent, covers 0.25x to 1.00x. The upper part, 20 to 100 percent, covers 1.00x to 5.00x.</p>
+<p>Above the slider, the exact value is printed as text, for example "Speed: 1.50x". With Extended speed on, the text also shows the percentage, for example "Speed: 1.50x (150%)".</p>
+<p>Pitch follows the same idea: 1.00x sits at 20 percent, and the printed value above the slider always tells you the exact multiplier.</p>
+<h2>What is saved, and when</h2>
+<p>Every change is saved the moment you make it. There is no Save button on this page. If you move the speed slider three times, three values are written, and the last one is what the app keeps.</p>
+<p>Settings are kept per language. Changing Punjabi's speed does not change English's.</p>
+<h2>The Test button</h2>
+<p>Test builds a sample sentence in that language, asks the engine to speak it at the current settings, and plays it. For Punjabi the sample is a Punjabi greeting; for Hindi, an Urdu, Spanish, French or German sample exists too; other languages get an English sentence.</p>
+<p>Test uses the saved setup, so press it after choosing the engine and voice. If the engine cannot speak the language, the page says "This engine could not speak Punjabi." rather than failing silently.</p>
+<p>While the test is running, the status line reads "Speaking test at 1.50x speed...", and it changes to "Test finished." when playback ends.</p>
+<h2>When a language has no engine</h2>
+<p>If no installed engine reports a language, the panel says so and points you to the Scan button in the top bar. This usually means the language is genuinely unavailable on your phone, and the fix is to install an engine that supports it, or to turn the language off in Add language.</p>
+<h2>Custom modes change this page</h2>
+<p>If you are using a Custom mode, the engine choice is locked to that mode's engine, and the panel tells you which engine it is. The other controls still work: voice, speed, pitch and volume are saved for that mode separately, so a Custom mode can sound different from your normal setup.</p>
+<h2>A practical starting point</h2>
+<p>For each language you actually read:</p>
+<ol>
+<li>Choose an engine that sounds clear to you.</li>
+<li>Try two or three voices with Test.</li>
+<li>Set the speed where you can follow comfortably, not the fastest you can survive.</li>
+<li>Leave pitch and volume at their defaults unless something sounds wrong.</li>
+</ol>
+<p>Then read a real page in your screen reader and adjust once more. Real text is a better test than a sample sentence.</p>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

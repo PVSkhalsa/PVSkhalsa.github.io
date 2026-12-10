@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Auto, Mix and Custom: how the three speaking modes work - PVS Khalsa</title><meta name="description" content="Choose how PVS TTS picks an engine for mixed-language text: one engine for everything, split by language, or one engine locked for all."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Auto, Mix and Custom: how the three speaking modes work</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>The mode decides which engine speaks. You set it once, on the Home tab, and it applies everywhere: in your screen reader, in reading apps, in everything that speaks through PVS TTS.</p>
+<p>Open Home and choose the Mode sub-button. You will see three choices, each a radio button:</p>
+<ul>
+<li>Auto mode</li>
+<li>Mix mode</li>
+<li>Custom mode</li>
+</ul>
+<p>Only one can be selected at a time.</p>
+<h2>Auto mode</h2>
+<p>Auto mode tries to use one engine for the whole text. If a single installed engine reports every language present in the text, that engine reads all of it. This is the smoothest result, because the whole sentence is spoken by one voice with one rhythm.</p>
+<p>If no single engine covers every language in the text, PVS TTS splits the text by language and uses your per-language setups, the same way Mix mode does.</p>
+<p>Use Auto when most of your reading is in one language, and you would rather have one consistent voice than a perfect voice for each part.</p>
+<h2>Mix mode</h2>
+<p>Mix mode always splits the text by language. Each part is spoken by the engine and voice you set up for that language in the Voices page.</p>
+<p>A line that mixes Punjabi and English, for example, is spoken in two voices: the Punjabi words in your Punjabi voice, the English words in your English voice. This is the mode most people want when they read messages that mix scripts.</p>
+<p>Below the choices, the app explains which language settings apply:</p>
+<ul>
+<li>For Latin letters, the language you set for Latin-script text.</li>
+<li>For Cyrillic letters, the language you set for Cyrillic-script text.</li>
+<li>For other scripts shared by several languages, the language you set for Non-Latin text.</li>
+</ul>
+<p>Those three choices live on Home, Other configuration.</p>
+<h2>Custom mode</h2>
+<p>A Custom mode locks one engine for everything. You choose the engine once and give the mode a name. The text is still split by language, but every part is spoken by that one engine.</p>
+<p>If the locked engine does not support a language in the text, PVS TTS reports that language instead of silently handing it to another engine. That is the point of a Custom mode: you always know which engine is speaking, even when the answer is "this engine cannot".</p>
+<p>Custom modes are useful when you trust one engine's pronunciation, or when a second engine misbehaves in your screen reader.</p>
+<h3>Adding a Custom mode</h3>
+<ol>
+<li>On Home, Mode, select Custom mode.</li>
+<li>Type a name in the Custom mode name field, for example "Google only".</li>
+<li>Open the Engine list and choose an engine.</li>
+</ol>
+<p>As soon as you choose an engine, the mode is saved and selected. A message confirms it, for example "Custom mode Google only added and selected".</p>
+<p>If you press the Engine list with an empty name, the app tells you to enter a name and choose an engine first.</p>
+<h3>Removing a Custom mode</h3>
+<p>Each saved Custom mode has a Remove button below the choices, named for the mode, for example "Remove custom mode Google only". Removing the mode you are currently using puts the app back to Auto mode.</p>
+<p>If only one Custom mode exists, selecting Custom mode picks that one immediately.</p>
+<h2>Switching modes without opening the app</h2>
+<p>PVS TTS includes a Quick Settings tile named PVS TTS mode. Add it once to your notification shade, and from then on one tap moves the mode to the next one in the list: Auto, then Mix, then each saved Custom mode, then back to Auto.</p>
+<p>The tile shows the current mode as its subtitle, and a screen reader reads the tile as, for example, "PVS TTS mode, Mix".</p>
+<h2>Which mode should you choose?</h2>
+<ul>
+<li><strong>Auto</strong> if one engine covers your usual reading and you want one voice.</li>
+<li><strong>Mix</strong> if you read text that mixes scripts and want each language in its best voice.</li>
+<li><strong>Custom</strong> if you want one engine, always, and want to be told when it cannot speak something.</li>
+</ul>
+<p>You can change modes as often as you like. Nothing else in your setup is affected.</p>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

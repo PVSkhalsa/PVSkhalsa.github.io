@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Caller names: hear a contact's name when the phone rings - PVS Khalsa</title><meta name="description" content="Enable the optional caller-name setup, which needs Contacts access and Android&#x27;s Caller ID role."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+<h1>Caller names: hear a contact's name when the phone rings</h1>
+<p>PVS TTS &middot; Updated 10 December 2026 &middot; App version 26.12.18</p>
+<p>The call announcement can say the caller's name instead of a generic message. This is optional, needs two Android permissions, and is explained in full before anything is asked for.</p>
+<h2>Where it is</h2>
+<p>Open the Announcement tab, Call announcement, then <strong>Caller-name setup</strong>. The page opens with Back and the title Caller names.</p>
+<p>You can also reach it from the Call announcement page directly; both open the same page.</p>
+<h2>What the page tells you</h2>
+<ul>
+<li>The feature is optional and off until you enable it.</li>
+<li>It speaks a saved contact's name for incoming mobile calls when Android supplies a number.</li>
+<li>The Call announcement switch must also be on, with an engine selected.</li>
+</ul>
+<p>Then the current state:</p>
+<ul>
+<li><strong>Caller names: On</strong>, or <strong>Off or setup incomplete</strong>.</li>
+<li><strong>Contacts access: allowed</strong>, or <strong>not allowed</strong>.</li>
+<li><strong>PVS TTS Caller ID role: selected</strong>, or <strong>not selected</strong>.</li>
+</ul>
+<h2>The disclosure, before anything is asked</h2>
+<p>Pressing <strong>Set up caller names</strong> opens a dialog titled <strong>Before enabling caller names</strong>. It explains three things.</p>
+<p><strong>What Contacts access is for.</strong> PVS TTS needs Contacts permission only to match the incoming number to a saved name on this phone and speak it. It does not upload or save contact names or numbers, does not read call history, and does not add them to diagnostics. The name is used briefly for this call and then discarded. The caller's number is also spoken, kept only in memory for that ring, and never saved.</p>
+<p><strong>What the Caller ID role means.</strong> Android will ask you to choose PVS TTS as the Caller ID and spam app. This replaces your current Caller ID or spam app and its spam identification or blocking features while PVS TTS holds that role. PVS TTS will not block, reject or silence calls. Your phone dialer is not replaced.</p>
+<p><strong>What the buttons do.</strong> Continue asks Android for Contacts access and the Caller ID choice, and you can deny either. Cancel asks for neither and leaves your setup unchanged.</p>
+<h2>The two steps</h2>
+<ol>
+<li>Press <strong>Continue to Android setup</strong>.</li>
+<li>Allow Contacts access when Android asks.</li>
+<li>Choose PVS TTS in the Caller ID and spam app list when Android asks.</li>
+</ol>
+<p>When both are in place, the page reports that caller names are enabled and reminds you to turn on the Call announcer to use them.</p>
+<h2>When it cannot work</h2>
+<ul>
+<li><strong>Below Android 10</strong>: the page says caller names require Android 10 or later, and that generic announcements still work.</li>
+<li><strong>Contacts denied</strong>: caller names stay off, and the page says so.</li>
+<li><strong>The role refused</strong>: caller names stay off, and the page says the Caller ID choice was not granted.</li>
+<li><strong>A phone that does not offer the role</strong>: the page says the phone does not offer it.</li>
+</ul>
+<p>In every one of those cases, the call announcement itself keeps working with the generic incoming-call message.</p>
+<h2>Turning it off</h2>
+<p><strong>Turn caller names off</strong> stops the feature. The page is honest about the rest: the Contacts permission and the Caller ID role are not automatically revoked. You can change them in Android settings.</p>
+<p><strong>Open default-app settings</strong> takes you to the Android page where the Caller ID role can be given to another app.</p>
+<h2>Privacy in short</h2>
+<ul>
+<li>Contacts are read on the phone, to match a number to a name. Nothing is uploaded.</li>
+<li>The name is discarded after the call announcement.</li>
+<li>Diagnostics and support reports do not include names or numbers.</li>
+<li>Calls are never blocked or silenced.</li>
+</ul>
+<h2>A note on the generic message</h2>
+<p>If you only want to know that a call is arriving, you do not need this setup at all. Leave caller names off and keep the call announcement on. You will hear the generic incoming-call message, and no permission is needed beyond phone state access.</p>
+<h2>Get the app</h2>
+<p>PVS TTS is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvs.tts">https://play.google.com/store/apps/details?id=com.pvs.tts</a></p>
+<p><a href="/articles/pvs-tts/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>
