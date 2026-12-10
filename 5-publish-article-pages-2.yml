@@ -1,0 +1,69 @@
+name: Publish article pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Unpack the article package
+        run: |
+          set -euo pipefail
+          ZIP="$(ls -1 *articles-package*.zip | head -1)"
+          export ZIP
+          echo "package: $ZIP"
+          python3 - <<'PY'
+          import os
+          import shutil
+          import zipfile
+
+          shutil.rmtree("/tmp/pkg", ignore_errors=True)
+          with zipfile.ZipFile(os.environ["ZIP"]) as z:
+              z.extractall("/tmp/pkg")
+
+          pages = 0
+          for root, _, files in os.walk("/tmp/pkg/site"):
+              for name in files:
+                  src = os.path.join(root, name)
+                  rel = os.path.relpath(src, "/tmp/pkg/site")
+                  dst = os.path.join(".", rel)
+                  os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
+                  with open(src, "rb") as fh, open(dst, "wb") as out:
+                      out.write(fh.read())
+                  pages += 1
+
+          sources = 0
+          for app in sorted(os.listdir("/tmp/pkg/src/articles-src")):
+              srcdir = os.path.join("/tmp/pkg/src/articles-src", app)
+              os.makedirs(os.path.join("articles-src", app), exist_ok=True)
+              for name in sorted(os.listdir(srcdir)):
+                  if name.endswith(".md"):
+                      with open(os.path.join(srcdir, name), "rb") as fh, open(
+                          os.path.join("articles-src", app, name), "wb"
+                      ) as out:
+                          out.write(fh.read())
+                      sources += 1
+
+          print("pages written:", pages, "sources written:", sources)
+          if pages != 86 or sources != 41:
+              raise SystemExit("unexpected package contents")
+          PY
+
+      - name: Commit the pages and the sources
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A articles articles-src 404.html sachkhand-kirtan.html pvs-gurbani-search gurbani
+          ZIP="$(ls -1 *articles-package*.zip | head -1)"
+          git rm -q "$ZIP"
+          git rm -q .github/workflows/publish-article-pages.yml
+          git commit -m "Add the Sachkhand Kirtan and PVS Gurbani Search articles, and a page for Gurbani links"
+          git push
