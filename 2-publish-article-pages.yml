@@ -1,0 +1,62 @@
+name: Publish article pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Unpack the article package
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          import zipfile
+
+          with zipfile.ZipFile("articles-package.zip") as z:
+              z.extractall("/tmp/pkg")
+
+          pages = 0
+          for root, _, files in os.walk("/tmp/pkg/site"):
+              for name in files:
+                  src = os.path.join(root, name)
+                  rel = os.path.relpath(src, "/tmp/pkg/site")
+                  dst = os.path.join(".", rel)
+                  os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
+                  with open(src, "rb") as fh, open(dst, "wb") as out:
+                      out.write(fh.read())
+                  pages += 1
+
+          os.makedirs("articles-src/pvs-tts", exist_ok=True)
+          sources = 0
+          srcdir = "/tmp/pkg/src/articles-src/pvs-tts"
+          for name in sorted(os.listdir(srcdir)):
+              if name.endswith(".md"):
+                  with open(os.path.join(srcdir, name), "rb") as fh, open(
+                      os.path.join("articles-src/pvs-tts", name), "wb"
+                  ) as out:
+                      out.write(fh.read())
+                  sources += 1
+
+          print("pages written:", pages, "sources written:", sources)
+          if pages != 37 or sources != 34:
+              raise SystemExit("unexpected package contents")
+          PY
+
+      - name: Commit the pages and the sources
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A articles articles-src pvs-tts.html
+          git rm -q articles-package.zip
+          git rm -q .github/workflows/publish-article-pages.yml
+          git commit -m "Publish the PVS TTS articles: 34 article pages, the app index and the articles index"
+          git push
