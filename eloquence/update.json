@@ -1,6 +1,6 @@
 {
- "versionCode": 2613013,
- "versionName": "26.13.13",
- "whatsNew": "Volume now works. The Volume setting and all three Audio optimization options change the loudness, and the voice holds one level instead of jumping up and down or cracking. The About page now has a Terms and Conditions link. Each page is now named once instead of twice, and its Back button sits clear of the status bar.",
- "downloadUrl": "https://drive.usercontent.google.com/download?id=1abbOub4EGsQFvZjMxQVTOzLENBAVK90x&export=download&confirm=t"
+ "versionCode": 2613014,
+ "versionName": "26.13.14",
+ "whatsNew": "Removed the tick sound that came in the middle of speech, including when swiping slowly. Volume changes are now one smooth step per block instead of many tiny ones, and a sentence that gets cut off ends in silence instead of a click.",
+ "downloadUrl": "https://drive.usercontent.google.com/download?id=1Nx4zaXViv8f5dZmiSGVS5dsKacOVZtqz&export=download&confirm=t"
 }
