@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Using PVS Gurbani Search with a screen reader - PVS Khalsa</title><meta name="description" content="How the app is built for TalkBack: named controls, headings, one label per line, and spoken confirmation of every action."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/pvs-gurbani-search/">Back to articles</a></p>
+<h1>Using PVS Gurbani Search with a screen reader</h1>
+<p>PVS Gurbani Search &middot; Updated 10 December 2026 &middot; App version 26.12.5</p>
+<p>PVS Gurbani Search is designed to be used with a screen reader such as TalkBack, and the same interface works for sighted users. This article explains what the screen reader will say, so you know what to expect.</p>
+<p>The app has no voice of its own. TalkBack reads the screen, and the app adds short spoken messages after actions so you know they worked.</p>
+<h2>Named controls</h2>
+<p>Every button has a name:</p>
+<ul>
+<li>The three tabs are <strong>Paath</strong>, <strong>Search</strong> and <strong>Favorites</strong>.</li>
+<li>The button at the top of the main screen is <strong>Menu</strong>, and it becomes <strong>Close menu</strong> while the menu is open.</li>
+<li>On a reading page, the buttons are <strong>Back</strong> and <strong>More options</strong>.</li>
+<li>On a search result, the star button is <strong>Add to favorites</strong> or <strong>Remove from favorites</strong>, depending on the line.</li>
+</ul>
+<p>Nothing is left as an unnamed icon, so you never have to guess what a control does.</p>
+<h2>Page titles</h2>
+<p>Each page reads its title once when it opens: the app name on the main screen, the citation on a shabad page, the paath's name on a paath page, <strong>Settings</strong> on the Settings page and <strong>About</strong> on the About page. The title is plain text, so it is not announced as a button.</p>
+<h2>Search results</h2>
+<p>Each result is one item for the screen reader. It reads:</p>
+<ol>
+<li>the Gurmukhi line;</li>
+<li>the English meaning, where there is one;</li>
+<li>the citation, for example "Sri Guru Granth Sahib Ji · Ang 1166".</li>
+</ol>
+<p>The star button is a separate item after the line, named <strong>Add to favorites</strong> or <strong>Remove from favorites</strong>.</p>
+<p>Move through the list with your usual screen reader gesture. Press a line to open the shabad.</p>
+<h2>Spoken messages</h2>
+<p>The app speaks a short message after each action, so you do not have to check the screen:</p>
+<ul>
+<li><strong>Searching</strong>, then <strong>"%d results found"</strong> or <strong>No results found</strong>.</li>
+<li><strong>Added to favorites</strong> or <strong>Removed from favorites</strong>.</li>
+<li><strong>Saving for offline</strong>, then <strong>Saved. This works without internet now.</strong></li>
+<li><strong>Offline copy removed</strong>.</li>
+<li><strong>Copied</strong>.</li>
+<li><strong>Saving to offline: 200 of 1430</strong> while a long paath is saved.</li>
+<li><strong>Getting the Paath text: 200 of 1430</strong> while a long paath is copied.</li>
+</ul>
+<p>These messages are announced by the screen reader without moving your focus away from what you are doing.</p>
+<h2>Settings</h2>
+<p>The four section names in Settings are headings, so you can jump between them with your screen reader's heading command.</p>
+<p>Each choice is read with its section name, for example "Theme: Dark" or "Text size: Large". After you change a setting, the focus stays on the choice you made, and the app announces the new state.</p>
+<h2>Sheets and menus</h2>
+<p>The menu opens in the same screen. The <strong>More options</strong> and Copy and Share sheets are announced by their titles: <strong>More options</strong>, <strong>Which text?</strong>, <strong>Share</strong> and <strong>What to copy?</strong>.</p>
+<p>When a sheet closes, the focus returns to the button that opened it, so you continue from the same place.</p>
+<h2>Moving around</h2>
+<ul>
+<li>The three tabs are at the bottom of the screen and are read by name.</li>
+<li>The <strong>Previous</strong> and <strong>Next</strong> buttons on your own paath move one page at a time, and the app announces the new position, for example "Sri Guru Granth Sahib Ji · Ang 2. 2 of 1430".</li>
+<li><strong>Load more results</strong> adds the next set below the current results without moving you to the top.</li>
+</ul>
+<h2>What the app does not do</h2>
+<p>The app does not read the Gurbani aloud in its own voice, and it does not start speaking on its own. The text is read by your screen reader when you move to it.</p>
+<h2>Download PVS Gurbani Search</h2>
+<p><a href="https://play.google.com/store/apps/details?id=gurshabad.awaaz">Download PVS Gurbani Search from Google Play</a></p>
+<p>PVS Gurbani Search is made by the PVS Khalsa team in Punjab, India.</p>
+<p><a href="/articles/pvs-gurbani-search/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

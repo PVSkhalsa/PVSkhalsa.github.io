@@ -25,65 +25,15 @@
     </nav>
   </div>
 </header>
-<div id='nf'>
-<section class='hero'>
-  <h1>Page not found</h1>
-  <p>We could not find that page. Try the home page.</p>
-  <a class='cta' href='/index.html'>Go to home page</a>
-</section>
-</div>
-<div id='appl' hidden>
-<section class='hero'>
-  <h1>PVS Gurbani Search</h1>
-  <p>This link opens in the PVS Gurbani Search app on Android. If the app is not installed, get it free from Google Play.</p>
-  <a class='cta' id='open-app' href='https://play.google.com/store/apps/details?id=gurshabad.awaaz'>Open in the app</a>
-<html lang='en'>
-<head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
-<title>PVS Khalsa</title>
-<meta name='robots' content='noindex'>
-<link rel='stylesheet' href='/styles.css'>
-</head>
-<body>
-<a class='skip-link' href='#main'>Skip to main content</a>
-<header class='site-header'>
-  <div class='header-inner'>
-    <a class='brand' href='/index.html'><span class='mark' aria-hidden='true'>PVS</span><span>PVS Khalsa</span></a>
-    <button class='menu-toggle' type='button' aria-expanded='false' aria-controls='primary-menu'>
-      <span class='bars' aria-hidden='true'>&#9776;</span> Menu
-    </button>
-    <nav class='primary-nav' aria-label='Primary'>
-      <ul id='primary-menu'>
-        <li><a href='/index.html'>Home</a></li>
-        <li><a href='/about/'>About</a></li>
-        <li><a href='/#apps'>Our Apps</a></li>
-        <li><a href='/#contact'>Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-<div id='nf'>
-<section class='hero'>
-  <h1>Page not found</h1>
-  <p>We could not find that page. Try the home page.</p>
-  <a class='cta' href='/index.html'>Go to home page</a>
-</section>
-</div>
-<div id='appl' hidden>
-<section class='hero'>
-  <h1>PVS Gurbani Search</h1>
-  <p>This link opens in the PVS Gurbani Search app on Android. If the app is not installed, get it free from Google Play.</p>
-  <a class='cta' id='open-app' href='https://play.google.com/store/apps/details?id=gurshabad.awaaz'>Open in the app</a>
-</section>
 <main id='main'>
-  <section aria-labelledby='get'>
-    <h2 id='get'>Get PVS Gurbani Search</h2>
-    <p>Search Gurbani and read it Ang by Ang. Free on Google Play.</p>
-    <p><a class='button-link' href='https://play.google.com/store/apps/details?id=gurshabad.awaaz'>Get it on Google Play</a></p>
-  </section>
+<section class='hero'>
+  <h1>Page not found</h1>
+  <p>We could not find that page. Try the home page.</p>
+  <p>If the address starts with /gurbani/, it is a link from PVS Gurbani Search. Those links point to a shabad, an Ang or a paath inside the app: they open in PVS Gurbani Search on an Android phone, and a computer has nothing to show for them.</p>
+  <a class='cta' href='/index.html'>Go to home page</a>
+  <p>PVS Gurbani Search is free on Google Play: <a class='button-link' id='open-app' href='https://play.google.com/store/apps/details?id=gurshabad.awaaz'>Get PVS Gurbani Search</a></p>
+</section>
 </main>
-</div>
 <footer class='site-footer'>
   <div class='footer-inner'>
     <section aria-labelledby='f-about'>
@@ -128,13 +78,12 @@
 (function(){
   if(location.pathname.indexOf('/gurbani/')!==0)return;
   document.title='PVS Gurbani Search';
-  document.getElementById('nf').hidden=true;
-  document.getElementById('appl').hidden=false;
   var p=location.pathname.replace(/^\/gurbani\//,'');
   var play='https://play.google.com/store/apps/details?id=gurshabad.awaaz';
   var a=document.getElementById('open-app');
   if(a && /Android/i.test(navigator.userAgent)){
     a.href='intent://gurbani/'+p+location.search+'#Intent;scheme=pvsgurbani;package=gurshabad.awaaz;S.browser_fallback_url='+encodeURIComponent(play)+';end';
+    a.textContent='Open in the app';
   }
 })();
 </script>

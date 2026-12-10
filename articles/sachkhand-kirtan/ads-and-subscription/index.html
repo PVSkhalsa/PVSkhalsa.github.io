@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ads and the subscription that removes them - PVS Khalsa</title><meta name="description" content="Where the banner appears, how it behaves with a screen reader, and the two subscription plans."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/sachkhand-kirtan/">Back to articles</a></p>
+<h1>Ads and the subscription that removes them</h1>
+<p>Sachkhand Kirtan &middot; Updated 10 December 2026 &middot; App version 26.12.3</p>
+<p>Sachkhand Kirtan is free, and a small banner ad at the bottom of the screen pays for it. A subscription removes every ad.</p>
+<h2>The banner ad</h2>
+<p>On the phone, a small banner sits at the bottom of the screen, below the tabs, on every page except the subscription page itself and fullscreen video.</p>
+<p>Three things about it matter if you use a screen reader:</p>
+<ul>
+<li>The banner has a visible label, Advertisement, and that label is the first thing in the strip, so you know what you have reached.</li>
+<li>The ad's own content is kept out of the accessibility tree. A screen reader cannot wander into the ad, and nothing inside it can take or trap the focus.</li>
+<li>The strip stays invisible until an ad arrives. If no ad arrives within about twelve seconds, the strip is removed rather than left as an empty box.</li>
+</ul>
+<p>The ad is the last item in the reading order, so it does not stand between you and the app.</p>
+<h2>Where there are no ads</h2>
+<ul>
+<li>On an Android TV or any leanback device.</li>
+<li>In fullscreen video.</li>
+<li>When the subscription is active.</li>
+</ul>
+<h2>The subscription</h2>
+<p>The subscription has two plans:</p>
+<ul>
+<li>Monthly.</li>
+<li>Yearly, which costs less over a year than twelve monthly payments.</li>
+</ul>
+<p>Prices are shown in Google Play's own currency and amount for your account when the plans load. If Google Play cannot return a price, the app shows a published fallback price, so the page is never empty.</p>
+<p>Payment goes through Google Play, and the subscription is tied to the Google account you buy it with.</p>
+<h2>Subscribing</h2>
+<p>Open Menu and choose Remove ads. The subscription page shows both plans, and either one starts Google Play's own purchase screen. Finish there, and the app confirms with Thank you. Ads are removed.</p>
+<p>If Google reports that the payment is pending, the app says so and explains that the ads will be removed once Google confirms the payment.</p>
+<h2>The daily offer</h2>
+<p>Once a day, if you have no subscription, the app can show a short full-screen offer when it starts. It never appears:</p>
+<ul>
+<li>for subscribers,</li>
+<li>on a TV,</li>
+<li>when the app was opened from a channel link, a Hukamnama link or the system shortcut,</li>
+<li>when Google Play has not returned both plans.</li>
+</ul>
+<p>The offer has a Close button as its first control, so it is the first thing a screen reader reaches. The yearly plan comes first, with the saving stated plainly against the monthly price. Not now is at the end, and Back closes it.</p>
+<h2>Restore purchases and manage the subscription</h2>
+<p>On the subscription page, Restore purchases checks Google Play for a subscription bought earlier on the same Google account. It reports either Purchases restored. Ads are removed. or No previous subscription was found on this Google account.</p>
+<p>Once the subscription is active, the menu item changes from Remove ads to Manage subscription, which opens your subscriptions in Google Play. Cancelling and changing the plan happen there, not in the app.</p>
+<h2>If the subscription lapses</h2>
+<p>The app checks the subscription quietly a few seconds after it starts, so an expired plan brings the ads back without any action from you.</p>
+<h2>If billing is unavailable</h2>
+<p>If Google Play billing cannot open, or the plans are missing, the app says so in plain words and the rest of the app keeps working. Nothing in the app is locked behind the subscription except the removal of ads.</p>
+<h2>Get the app</h2>
+<p>Sachkhand Kirtan is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvskhalsa.app.sachkhandkirtan">https://play.google.com/store/apps/details?id=com.pvskhalsa.app.sachkhandkirtan</a></p>
+<p>Sachkhand Kirtan is made by the PVS Khalsa team in Punjab, India.</p>
+<p><a href="/articles/sachkhand-kirtan/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>

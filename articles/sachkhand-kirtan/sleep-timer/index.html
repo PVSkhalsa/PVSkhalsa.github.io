@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The sleep timer and global auto-sleep - PVS Khalsa</title><meta name="description" content="Stop playback after 15, 30, 45 or 60 minutes, for one session or for every channel you start."><style>body{margin:0;background:#fff;color:#251f21;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 24px 64px}h1{font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;font-weight:400}h2{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;margin-top:2rem}p,li{overflow-wrap:anywhere}li{margin:.5rem 0}a{color:#276558}ul{padding-left:1.4rem}@media(max-width:420px){main{padding:24px 20px}h1{font-size:1.8rem}}</style><link rel="stylesheet" href="https://pvskhalsa.in/styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="bars" aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="primary-nav" aria-label="Primary"><ul id="primary-menu">
+<li><a href="/index.html">Home</a></li><li><a href="/#apps">Our Apps</a></li><li><a href="/#contact">Contact</a></li>
+</ul></nav></div></header><main id="main">
+<p><a href="/articles/sachkhand-kirtan/">Back to articles</a></p>
+<h1>The sleep timer and global auto-sleep</h1>
+<p>Sachkhand Kirtan &middot; Updated 10 December 2026 &middot; App version 26.12.3</p>
+<p>The sleep timer stops playback after a set number of minutes, so the audio does not play all night. There are two versions: one for the session you are listening to, and one that applies to every channel you start.</p>
+<h2>The sleep timer for the current session</h2>
+<p>Open the player and choose More, then Sleep timer. A dialog titled Sleep timer offers:</p>
+<ul>
+<li>Off</li>
+<li>15 minutes</li>
+<li>30 minutes</li>
+<li>45 minutes</li>
+<li>60 minutes</li>
+</ul>
+<p>Choose one and the app confirms with Sleep timer: 30 minutes, or Sleep timer off.</p>
+<p>While the timer runs, the player status line adds a line such as Sleep timer: 18 minutes remaining. The line is not announced on its own, so it will not interrupt a screen reader; you hear the remaining time when you move to the status line.</p>
+<p>When the time is up, playback pauses, the recording stops if one is running, and the status line says Sleep timer finished.</p>
+<h2>Global auto-sleep</h2>
+<p>Global auto-sleep applies the same timer automatically every time a new channel starts. Open Menu, then Settings, then Global sleep timer under Player settings. The dialog is titled Global auto-sleep and offers the same choices.</p>
+<p>Choose 30 minutes and every channel you start from then on begins a 30 minute timer. That is useful if you listen at night and often fall asleep with the app open, because you set it once instead of setting it each time.</p>
+<p>The choice is remembered until you set it back to Off.</p>
+<h2>How the two work together</h2>
+<ul>
+<li>A timer you set from the player applies to that session.</li>
+<li>The global auto-sleep timer is applied again whenever the channel changes.</li>
+<li>Changing channel clears a timer that was running, then applies the global setting, if one is set. In practice, a global setting always wins at a channel change.</li>
+</ul>
+<h2>Where the timer lives</h2>
+<p>The timer belongs to the playback service, not to the screen. It keeps running when you leave the player, when you switch to another app, and when the screen is off. That is the point of it: you can put the phone down and let it stop.</p>
+<p>If playback stops for another reason, the timer is cleared with it.</p>
+<h2>When to use which</h2>
+<ul>
+<li>Use the session timer when you want to finish a particular programme and then stop.</li>
+<li>Use global auto-sleep when you listen at bedtime and want the same limit every night without thinking about it.</li>
+<li>Use Off when you are listening during the day and want the stream to keep running until you stop it.</li>
+</ul>
+<h2>A note for screen reader users</h2>
+<p>The sleep timer never speaks by itself. You will not hear a warning before it stops. If you need one, set the timer a little shorter than you need and check the status line before you settle down.</p>
+<h2>Get the app</h2>
+<p>Sachkhand Kirtan is free on Google Play: <a href="https://play.google.com/store/apps/details?id=com.pvskhalsa.app.sachkhandkirtan">https://play.google.com/store/apps/details?id=com.pvskhalsa.app.sachkhandkirtan</a></p>
+<p>Sachkhand Kirtan is made by the PVS Khalsa team in Punjab, India.</p>
+<p><a href="/articles/sachkhand-kirtan/">Back to articles</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">PVS Khalsa</h2>
+      <p>Accessible apps for the blind and visually impaired community, and Gurbani apps for everyone. Built by the PVS Khalsa team in Punjab, India.</p>
+    </section>
+    <nav aria-labelledby="f-nav">
+      <h2 id="f-nav">Site</h2>
+      <ul class="footer-nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/#apps">Our Apps</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="f-policies">
+      <h2 id="f-policies">Policies</h2>
+      <ul class="footer-nav">
+        <li><a href="/refund-policy">Refund Policy</a></li>
+        <li><a href="/accessibility-policy">Accessibility Policy</a></li>
+        <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="f-social">
+      <h2 id="f-social">Follow us</h2>
+      <ul class="social-list">
+        <li><a href="https://www.youtube.com/@accessibleblindcafe" rel="noopener"><span class="icon" aria-hidden="true">&#9654;</span> YouTube &ndash; Accessible Blind Cafe</a></li>
+        <li><a href="https://t.me/pvskhalsaofficial" rel="noopener"><span class="icon" aria-hidden="true">&#9992;</span> Telegram &ndash; PVS Khalsa Official</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact">Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:support@pvskhalsa.in">support@pvskhalsa.in</a></p>
+        <p>Punjab, India</p>
+      </address>
+    </section>
+  </div>
+  <p class="footer-bottom">&copy; 2026 PVS Khalsa. All rights reserved.</p>
+</footer><script src="/site.js"></script></body></html>
