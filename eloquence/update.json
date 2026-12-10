@@ -1,6 +1,6 @@
 {
- "versionCode": 2613014,
- "versionName": "26.13.14",
- "whatsNew": "Removed the tick sound that came in the middle of speech, including when swiping slowly. Volume changes are now one smooth step per block instead of many tiny ones, and a sentence that gets cut off ends in silence instead of a click.",
- "downloadUrl": "https://drive.usercontent.google.com/download?id=1Nx4zaXViv8f5dZmiSGVS5dsKacOVZtqz&export=download&confirm=t"
+ "versionCode": 2613015,
+ "versionName": "26.13.15",
+ "whatsNew": "Added USA English as a language of its own, with its own voice data, and it is now the default; UK English is still there to choose. Android's own voice list now offers every language the engine carries instead of a single entry, and each is named in full, such as English (United States) and English (United Kingdom).",
+ "downloadUrl": "https://drive.usercontent.google.com/download?id=1qq9CHjJX4PUfKILUSQcoxo2Ip-nAavNv&export=download&confirm=t"
 }
