@@ -1,6 +1,6 @@
 {
-  "versionCode": 2613012,
-  "versionName": "26.13.12",
-  "whatsNew": "Steady volume is smoother: the level now changes gradually instead of in sudden steps, so a line no longer jumps loud and then suddenly drops, and loud parts should sound less boomy. Nothing else changed.",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1yaLwGkDmh-iiaVNtU__mpaYeyUW8ONK5&export=download&confirm=t"
+ "versionCode": 2613013,
+ "versionName": "26.13.13",
+ "whatsNew": "Volume now works. The Volume setting and all three Audio optimization options change the loudness, and the voice holds one level instead of jumping up and down or cracking. The About page now has a Terms and Conditions link. Each page is now named once instead of twice, and its Back button sits clear of the status bar.",
+ "downloadUrl": "https://drive.usercontent.google.com/download?id=1abbOub4EGsQFvZjMxQVTOzLENBAVK90x&export=download&confirm=t"
 }
