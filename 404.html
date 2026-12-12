@@ -27,11 +27,11 @@
 </header>
 <main id='main'>
 <section class='hero'>
-  <h1>Page not found</h1>
-  <p>We could not find that page. Try the home page.</p>
-  <p>If the address starts with /gurbani/, it is a link from PVS Gurbani Search. Those links point to a shabad, an Ang or a paath inside the app: they open in PVS Gurbani Search on an Android phone, and a computer has nothing to show for them.</p>
-  <a class='cta' href='/index.html'>Go to home page</a>
-  <p>PVS Gurbani Search is free on Google Play: <a class='button-link' id='open-app' href='https://play.google.com/store/apps/details?id=gurshabad.awaaz'>Get PVS Gurbani Search</a></p>
+  <h1 id='nf-title'>Page not found</h1>
+  <p id='nf-text'>We could not find that page. Try the home page.</p>
+  <p>If this link came from PVS Gurbani Search, it points to a shabad, an Ang or a paath. When the reference exists, the text is on this site and the same link opens it in the app on an Android phone.</p>
+  <p><a class='cta' id='open-app' href='/index.html'>Go to home page</a></p>
+  <p><a class='button-link' href='https://play.google.com/store/apps/details?id=gurshabad.awaaz'>Get PVS Gurbani Search on Google Play</a></p>
 </section>
 </main>
 <footer class='site-footer'>
@@ -78,15 +78,36 @@
 <script src='/site.js'></script>
 <script>
 (function(){
-  if(location.pathname.indexOf('/gurbani/')!==0)return;
-  document.title='PVS Gurbani Search';
-  var p=location.pathname.replace(/^\/gurbani\//,'');
-  var play='https://play.google.com/store/apps/details?id=gurshabad.awaaz';
-  var a=document.getElementById('open-app');
-  if(a && /Android/i.test(navigator.userAgent)){
-    a.href='intent://gurbani/'+p+location.search+'#Intent;scheme=pvsgurbani;package=gurshabad.awaaz;S.browser_fallback_url='+encodeURIComponent(play)+';end';
-    a.textContent='Open in the app';
+  var p = location.pathname;
+  if (p.indexOf('/gurbani/') !== 0) return;
+  var rest = p.replace(/^\/gurbani\//, '').split('/');
+  var kind = rest[0] || '';
+  var value = rest[1] || '';
+  var title = 'Reference not found';
+  var msg = 'This link from PVS Gurbani Search points to a shabad, an Ang or a paath that we could not find.';
+  var n = parseInt(value, 10);
+  if (kind === 'ang') {
+    title = 'Ang not found';
+    if (isNaN(n)) msg = 'That link does not name an Ang.';
+    else if (n < 1 || n > 1430) msg = 'Ang ' + n + ' is not in Sri Guru Granth Sahib Ji. Angs run from 1 to 1,430.';
+    else msg = 'We could not find Ang ' + n + '.';
+  } else if (kind === 'shabad') {
+    title = 'Shabad not found';
+    msg = 'We could not find that shabad. The link may carry a number that is not in Sri Guru Granth Sahib Ji.';
+  } else if (kind === 'panna') {
+    title = 'Ang not found';
+    if (isNaN(n)) msg = 'That link does not name an Ang of Sri Dasam Granth Sahib Ji.';
+    else msg = 'Sri Dasam Granth Sahib Ji, Ang ' + n + ', is not one that PVS Gurbani Search can open.';
+  } else if (kind === 'paath') {
+    title = 'Paath not found';
+    msg = value ? 'There is no paath called "' + value + '" in PVS Gurbani Search.' : 'That link does not name a paath.';
   }
+  document.title = title + ' | PVS Khalsa';
+  document.getElementById('nf-title').textContent = title;
+  document.getElementById('nf-text').textContent = msg;
+  var a = document.getElementById('open-app');
+  a.textContent = 'Open in the PVS Gurbani Search app';
+  a.href = location.href;
 })();
 </script>
 </body>
