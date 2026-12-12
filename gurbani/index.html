@@ -28,7 +28,7 @@
 <section class='hero'>
   <h1>PVS Gurbani Search</h1>
   <p>This link opens in the PVS Gurbani Search app on Android. If the app is not installed, get it free from Google Play.</p>
-  <a class='cta' id='open-app' href='https://play.google.com/store/apps/details?id=gurshabad.awaaz'>Open in the app</a>
+  <p><a class='cta' id='open-app' href='https://pvskhalsa.in/gurbani/'>Open in the PVS Gurbani Search app</a></p>
 </section>
 <main id='main'>
   <section aria-labelledby='get'>
@@ -79,15 +79,6 @@
   <p class='footer-bottom'>© 2025–2026 PVS Khalsa. All rights reserved.</p>
 </footer>
 <script src='/site.js'></script>
-<script>
-(function(){
-  var p=location.pathname.replace(/^\/gurbani\//,'');
-  var play='https://play.google.com/store/apps/details?id=gurshabad.awaaz';
-  var a=document.getElementById('open-app');
-  if(a && /Android/i.test(navigator.userAgent)){
-    a.href='intent://gurbani/'+p+location.search+'#Intent;scheme=pvsgurbani;package=gurshabad.awaaz;S.browser_fallback_url='+encodeURIComponent(play)+';end';
-  }
-})();
-</script>
+
 </body>
 </html>
