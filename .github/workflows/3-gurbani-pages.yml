@@ -1,0 +1,38 @@
+name: Generate Gurbani share pages
+
+# One-off / occasional job. Writes one static page per Gurbani Search share
+# reference (/gurbani/ang/N, /gurbani/shabad/ID, /gurbani/panna/N,
+# /gurbani/paath/KEY) from the Gurbani Soul API, then commits them. GitHub
+# Pages cannot rewrite URLs, so each reference needs its own file.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate pages
+        run: python3 .github/scripts/gen_gurbani_pages.py --out .
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gurbani/ang gurbani/shabad gurbani/panna gurbani/paath
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Add Gurbani Search share pages (Ang, shabad, paath)"
+            git push
+          fi
