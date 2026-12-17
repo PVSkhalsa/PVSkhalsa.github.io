@@ -7,7 +7,7 @@
 </head>
 <body>
 <h1>Accessible Blind Cafe Privacy Policy</h1>
-<p>Effective date: 13 December 2026</p>
+<p>Effective date: 17 December 2026</p>
 <p>App: Accessible Blind Cafe (Android package com.pvskhalsa.app.blindcafe)</p>
 <p>Developer: PVS Khalsa</p>
 <p>Accessible Blind Cafe is a directory of groups, channels and contacts for the blind community. It helps blind users find communities, reach them easily and collaborate with each other. This page explains what the app does with information.</p>
@@ -22,6 +22,7 @@
 <li>Your choices (birth year and the age band derived from it, favorites, text size, theme, layout and your notifications list) are stored on your phone. Android automatic backup is disabled; device-maker transfer tools may behave differently.</li>
 <li>You can report a problem or a safety concern from the app's menu, or from a listing's details. The report is sent straight from the app to the developer's own support service, which passes it to the team's support chat; it carries your name, your email address, the category you choose, your message, and basic details about the phone and the app. The email option appears only when the app cannot send the report itself.</li>
 <li>Contact links (for example WhatsApp, Telegram, YouTube, phone or email) open those apps or sites. They are separate services with their own privacy policies.</li>
+<li>The app also holds a set of everyday tools that speak: a compass, a flashlight, a colour detector, a magnifier, a light detector and finder, a step counter, a speedometer, Wi-Fi details, the weather, reminders, the time, and announcements for notifications, one-time codes, payments, calls, the battery, the network, airplane mode, the screen lock and low storage. Every tool works on your phone. None of them has an account, and none of them sends what it reads to the developer. The tools are explained in "The tools" below.</li>
 </ul>
 <h2>Age-appropriate content</h2>
 <ul>
@@ -55,6 +56,20 @@
 <li>A report that could not be sent stays on your phone until the team accepts a later attempt. It is cleared from your phone once the report has been accepted.</li>
 <li>The team replies to the email address you give. Please do not include anyone else's personal details in a report unless you have their permission.</li>
 </ul>
+<h2>The tools</h2>
+<ul>
+<li>Every tool works on your phone. None of them has an account, none of them has advertising, and none of them sends what it reads to the developer.</li>
+<li><b>Camera tools</b> (Colour detector, Magnifier, Light finder): the camera picture is looked at on your phone and thrown away straight afterwards. Nothing is saved, sent or shown to anyone else. The camera is used only while its page is open and switched on.</li>
+<li><b>Location tools</b> (Speedometer, and the "use my current location" choice in the weather): the position is used on your phone to work out your speed, or to work out the name of the place you are in. The position itself is never saved and never sent anywhere. The speedometer runs while its switch is on and shows a notification saying so, with a Stop action.</li>
+<li><b>Step counter</b>: reads the phone's own step counter to tell you how many steps you have taken today. A record of each day, its total and its hours is kept on your phone for about six months and goes when the app is uninstalled.</li>
+<li><b>Weather</b>: the forecast comes from Open-Meteo. Only a place name is sent - either the city you typed, or the name worked out on your phone from your position. The position itself never leaves the phone.</li>
+<li><b>Speech</b>: everything a tool says is spoken by a speech engine installed on your phone. The words are not sent anywhere.</li>
+<li><b>Notification announcer, OTP announcer and Payment announcer</b>: these use Android's notification access, which you grant yourself in Android settings. A new notification is read once, on your phone, to speak it. Nothing is kept and nothing is sent. When a one-time code is read, it is copied to the phone's clipboard so you can paste it.</li>
+<li><b>Caller name announcer</b>: this uses the phone's caller ID role, which you grant yourself. It looks a number up in your contacts, on your phone, to say who is calling. No contact is copied, stored or sent anywhere.</li>
+<li><b>Announcements</b> (battery and charger, network, airplane mode, screen lock, storage warning): these are read from Android on your phone. To keep working while the app is closed they need the background announcements switch, which shows a quiet ongoing notification with a Stop action.</li>
+<li><b>Task reminder and Time announcer</b>: the reminders and timers you set are kept on your phone only.</li>
+<li><b>Wi-Fi details</b>: the network name, the address on the network and the link speed are read on your phone. Android only gives the network name to an app with location permission.</li>
+</ul>
 <h2>Service providers</h2>
 <ul>
 <li>The app runs on Google Firebase: Firebase Cloud Messaging delivers announcements and Cloud Firestore stores the directory and pending registrations. Update checks use Google Play's In-App Update library. Reports travel through Cloudflare Workers, the developer's own server, and reach the team through Telegram. Google's own privacy policy covers how Google processes data on its services: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. Cloudflare's policy is at <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>, and Telegram's at <a href="https://telegram.org/privacy">https://telegram.org/privacy</a>.</li>
@@ -66,9 +81,19 @@
 </ul>
 <h2>Permissions</h2>
 <ul>
-<li>The app declares exactly two permissions: INTERNET and POST_NOTIFICATIONS. It does not declare contacts, SMS, location, microphone, camera, call log or any other permission.</li>
-<li>Internet: downloads the directory, sends registrations, sends reports, connects to Firebase Cloud Messaging so announcements can arrive, fetches a YouTube title when you ask for it, and checks for app updates.</li>
-<li>Notifications: shows announcements. You can refuse this permission and still use the directory.</li>
+<li><b>Internet</b>: downloads the directory, sends registrations and reports, connects to Firebase Cloud Messaging so announcements can arrive, fetches a YouTube title when you ask for it, fetches the weather, and checks for app updates.</li>
+<li><b>Notifications</b>: shows announcements and the ongoing notifications for the speedometer and background announcements. You can refuse this and still use the directory and every tool.</li>
+<li><b>Network and Wi-Fi state</b>: lets the network announcer say when Wi-Fi or mobile data connects and disconnects, and lets Wi-Fi details read the network you are on.</li>
+<li><b>Camera</b>: used only by the camera tools, only while their page is open and switched on.</li>
+<li><b>Location</b>: used by the speedometer while it is on, by "use my current location" in the weather, and to read the Wi-Fi network name.</li>
+<li><b>Physical activity</b>: used by the step counter to read the phone's step sensor.</li>
+<li><b>Contacts</b>: used only by the caller name announcer, to look up a calling number. It is optional and off until you switch it on.</li>
+<li><b>Notification access</b>: a special access you grant in Android settings, used by the notification, one-time code and payment announcers.</li>
+<li><b>Caller ID role</b>: a special role you grant in Android settings, used by the caller name announcer.</li>
+<li><b>Alarms and reminders</b>: used to speak a timer or a reminder at the time you set, even with the app closed.</li>
+<li><b>Vibration</b>: used by the light detector when you ask it to vibrate with a reading.</li>
+<li><b>Start at phone start-up</b>: used only to keep the announcements you switched on working after the phone restarts.</li>
+<li><b>Foreground services</b>: used only while you switch them on, for the speedometer with the screen off and for the background announcements. Both show a notification with a Stop action.</li>
 </ul>
 <h2>Changes</h2>
 <ul>
@@ -122,4 +147,5 @@
 </footer>
 </body>
 </html>
+
 
