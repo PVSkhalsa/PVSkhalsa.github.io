@@ -1,5 +1,7 @@
-version=26.12.22-alpha26
-code=2611176
+version=26.12.22-alpha27
+code=2611177
 notes:
-Your own update screen: the app now shows the What's new and the size itself, with one Update button.
-The accessibility permission is gone: nothing has to be switched on in Android's Accessibility settings.
+Smart speech is a new page in Settings with five new things. Nothing is on until you turn it on.
+Repeat the last sentence from Home, or from a new Quick Settings tile, and repeat it slower if you want.
+Slow down the links, email addresses, codes and long numbers, and hear quotes in a second voice.
+Give the phone speaker, headphones and Bluetooth each their own voice and speed, and set a sleep timer that stops speech after the minutes you choose.
