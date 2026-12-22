@@ -1,7 +1,6 @@
-version=26.12.22-alpha27
-code=2611177
+version=26.12.22-alpha31
+code=2611181
 notes:
-Smart speech is a new page in Settings with five new things. Nothing is on until you turn it on.
-Repeat the last sentence from Home, or from a new Quick Settings tile, and repeat it slower if you want.
-Slow down the links, email addresses, codes and long numbers, and hear quotes in a second voice.
-Give the phone speaker, headphones and Bluetooth each their own voice and speed, and set a sleep timer that stops speech after the minutes you choose.
+What's New is our own page again. It shows the version you have and what changed in it.
+Fixed the crash that closed the app when opening any item inside Smart speech (Beta).
+Voice per app: choosing apps works now, and Done is pinned at the bottom right.
