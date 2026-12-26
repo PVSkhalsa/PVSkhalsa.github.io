@@ -1,5 +1,6 @@
-version=26.12.22-alpha46
-code=2611196
+version=26.12.22-alpha47
+code=2611197
 notes:
-A part of the text that could not be spoken no longer stops the rest of it.
-Speech carries on across a Punjabi to English switch.
+Rate Us is in the More options menu, right after Share app, and opens the PVS TTS page in Google Play.
+A small popup asks you to rate PVS TTS from time to time, at most once a day, with two buttons, Cancel and Rate Us.
+Nothing else changed.
