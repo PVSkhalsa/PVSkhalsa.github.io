@@ -1,7 +1,5 @@
-version=26.12.22-alpha45
-code=2611195
+version=26.12.22-alpha46
+code=2611196
 notes:
-Reading no longer stops part way through a text: a Punjabi or Hindi part no longer waits for its voice to start.
-The pause at a comma and at a full stop is shorter again, the length it had before.
-About is rewritten: it describes every part of the app now, one section at a time, and shows the version you have.
-Privacy Policy and Terms and Conditions are now in the More options menu, in that order.
+A part of the text that could not be spoken no longer stops the rest of it.
+Speech carries on across a Punjabi to English switch.
