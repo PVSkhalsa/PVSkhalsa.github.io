@@ -1,0 +1,90 @@
+name: Site header logo and Telegram link
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Header logo
+        run: |
+          python3 - <<'PYEOF'
+          import pathlib, sys
+
+          OLD = [
+              "<a class='brand' href='/index.html'><span class='mark' aria-hidden='true'>PVS</span><span>PVS Khalsa</span></a>",
+              '<a class="brand" href="/index.html"><span class="mark" aria-hidden="true">PVS</span><span>PVS Khalsa</span></a>',
+          ]
+          NEW = ("<a class='brand' href='/index.html'><picture>"
+                 "<source media='(max-width: 600px)' srcset='/logo-mark.png'>"
+                 "<img src='/logo-header.png' alt='PVS Khalsa'></picture></a>")
+
+          files = [p for p in pathlib.Path('.').rglob('*.html') if '.git' not in p.parts]
+          changed = 0
+          for p in files:
+              s = p.read_text(encoding='utf-8')
+              n = s
+              for o in OLD:
+                  n = n.replace(o, NEW)
+              if n != s:
+                  p.write_text(n, encoding='utf-8')
+                  changed += 1
+          print('pages changed:', changed)
+
+          left = [str(p) for p in files if "class='mark' aria-hidden='true'>PVS" in p.read_text(encoding='utf-8')]
+          if left:
+              print('old brand markup still present in', len(left), 'files'); sys.exit(1)
+
+          css = pathlib.Path('styles.css')
+          c = css.read_text(encoding='utf-8')
+          if '.brand img{' not in c:
+              css.write_text(c.rstrip('\n') + "\n.brand img{display:block;height:40px;width:auto}\n@media (max-width:600px){.brand img{height:36px}}\n", encoding='utf-8')
+              print('styles.css patched')
+          PYEOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no header changes"
+          else
+            git commit -m "Put the PVS Khalsa logo in the site header"
+            git push
+          fi
+
+      - name: Telegram link
+        run: |
+          python3 - <<'PYEOF'
+          import pathlib, sys
+
+          OLD_URL = "https://t.me/pvskhalsaofficial"
+          NEW_URL = "https://t.me/accessibleblindcafe"
+          OLD_LABEL = "Telegram &ndash; PVS Khalsa Official"
+          NEW_LABEL = "Telegram &ndash; Accessible Blind Cafe"
+
+          files = [p for p in pathlib.Path('.').rglob('*.html') if '.git' not in p.parts]
+          changed = 0
+          for p in files:
+              s = p.read_text(encoding='utf-8')
+              n = s.replace(OLD_URL, NEW_URL).replace(OLD_LABEL, NEW_LABEL)
+              if n != s:
+                  p.write_text(n, encoding='utf-8')
+                  changed += 1
+          print('pages changed:', changed)
+
+          left = [str(p) for p in files if OLD_URL in p.read_text(encoding='utf-8')]
+          if left:
+              print('old Telegram link still present in', len(left), 'files'); sys.exit(1)
+          PYEOF
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no Telegram changes"
+          else
+            git commit -m "Point the footer Telegram link to the new channel"
+            git push
+          fi
