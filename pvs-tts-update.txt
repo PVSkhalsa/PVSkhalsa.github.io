@@ -1,6 +1,7 @@
-version=26.12.22-alpha31
-code=2611181
+version=26.12.22-alpha45
+code=2611195
 notes:
-What's New is our own page again. It shows the version you have and what changed in it.
-Fixed the crash that closed the app when opening any item inside Smart speech (Beta).
-Voice per app: choosing apps works now, and Done is pinned at the bottom right.
+Reading no longer stops part way through a text: a Punjabi or Hindi part no longer waits for its voice to start.
+The pause at a comma and at a full stop is shorter again, the length it had before.
+About is rewritten: it describes every part of the app now, one section at a time, and shows the version you have.
+Privacy Policy and Terms and Conditions are now in the More options menu, in that order.
