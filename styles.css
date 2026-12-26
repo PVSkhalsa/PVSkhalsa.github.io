@@ -71,3 +71,5 @@ h3{color:var(--navy-2)}
 .page-title{margin-bottom:.4rem}
 .updated{color:var(--muted);font-size:.95rem}
 address{font-style:normal}
+.brand img{display:block;height:40px;width:auto}
+@media (max-width:600px){.brand img{height:36px}}
