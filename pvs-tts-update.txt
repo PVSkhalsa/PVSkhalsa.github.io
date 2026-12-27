@@ -1,6 +1,4 @@
-version=26.12.22-alpha47
-code=2611197
+version=26.12.22-alpha48
+code=2611198
 notes:
-Rate Us is in the More options menu, right after Share app, and opens the PVS TTS page in Google Play.
-A small popup asks you to rate PVS TTS from time to time, at most once a day, with two buttons, Cancel and Rate Us.
-Nothing else changed.
+Speech Flow TTS starts reading in about a second now, instead of four or five.
