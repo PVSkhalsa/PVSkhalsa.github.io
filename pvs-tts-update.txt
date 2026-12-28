@@ -1,4 +1,5 @@
-version=26.12.22-alpha48
-code=2611198
+version=26.12.22-alpha49
+code=2611199
 notes:
 Speech Flow TTS starts reading in about a second now, instead of four or five.
+The app can no longer mistake a fast engine for a slow one.
