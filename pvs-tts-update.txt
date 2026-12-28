@@ -1,5 +1,6 @@
-version=26.12.22-alpha49
-code=2611199
+version=26.12.22-alpha50
+code=2611200
 notes:
-Speech Flow TTS starts reading in about a second now, instead of four or five.
-The app can no longer mistake a fast engine for a slow one.
+A space is never a piece boundary, so a name like "Aakash Sharma" is spoken as one piece on every engine.
+The other languages' engines no longer start when the service is created, so nothing starts a second engine while you wait for the first word.
+The diagnostics now print per-engine first-audio numbers, average and slowest, so a delay report carries real milliseconds.
