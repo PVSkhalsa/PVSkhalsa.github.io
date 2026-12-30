@@ -471,8 +471,7 @@ button.submit:disabled{background:#9aa7b5;border-color:#9aa7b5;cursor:not-allowe
       lines.push('  ' + k + ' at ' + data.times.sections[k]);
     });
     lines.push('Accepted version 1.1, dated 30 December 2026.');
-    return lines.join('
-');
+    return lines.join(String.fromCharCode(10));
   }
 
   function postToForm(data) {
