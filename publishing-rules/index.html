@@ -475,42 +475,30 @@ button.submit:disabled{background:#9aa7b5;border-color:#9aa7b5;cursor:not-allowe
   }
 
   function postToForm(data) {
-    var iframe = document.getElementById('sink');
-    if (!iframe) {
-      iframe = document.createElement('iframe');
-      iframe.name = 'sink'; iframe.id = 'sink';
-      iframe.style.display = 'none';
-      document.body.appendChild(iframe);
-    }
-    var f = document.createElement('form');
-    f.method = 'POST';
-    f.action = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse';
-    f.target = 'sink';
-    f.style.display = 'none';
-    function add(n, v) {
-      var i = document.createElement('input');
-      i.type = 'hidden'; i.name = n; i.value = v; f.appendChild(i);
-    }
-    add('pageHistory', '0,1');
-    add(ENTRIES.name, data.name);
-    add(ENTRIES.mobile, data.mobile);
-    add(ENTRIES.whatsapp, data.whatsapp);
-    add(ENTRIES.owner, data.owner);
-    add(ENTRIES.team, data.team);
-    add(ENTRIES.email, data.email);
-    add(ENTRIES.signature, data.signature);
-    add(ENTRIES.record, recordText(data));
+    var p = new URLSearchParams();
+    p.append('pageHistory', '0,1');
+    p.append(ENTRIES.name, data.name);
+    p.append(ENTRIES.mobile, data.mobile);
+    p.append(ENTRIES.whatsapp, data.whatsapp);
+    p.append(ENTRIES.owner, data.owner);
+    p.append(ENTRIES.team, data.team);
+    p.append(ENTRIES.email, data.email);
+    p.append(ENTRIES.signature, data.signature);
+    p.append(ENTRIES.record, recordText(data));
     var dob = splitDate(data.dob);
-    if (dob) { add(ENTRIES.dobYear, dob.y); add(ENTRIES.dobMonth, dob.m); add(ENTRIES.dobDay, dob.d); }
+    if (dob) { p.append(ENTRIES.dobYear, dob.y); p.append(ENTRIES.dobMonth, dob.m); p.append(ENTRIES.dobDay, dob.d); }
     var sd = splitDate(data.date);
-    if (sd) { add(ENTRIES.signYear, sd.y); add(ENTRIES.signMonth, sd.m); add(ENTRIES.signDay, sd.d); }
+    if (sd) { p.append(ENTRIES.signYear, sd.y); p.append(ENTRIES.signMonth, sd.m); p.append(ENTRIES.signDay, sd.d); }
     ['d1', 'd2', 'd3', 'd4'].forEach(function (k) {
-      data.declarations[k].forEach(function (v) { add(ENTRIES[k], v); });
+      data.declarations[k].forEach(function (v) { p.append(ENTRIES[k], v); });
     });
-    add(ENTRIES.accept, 'I have read and accept version 1.1, dated 30 December 2026, of the Rules and Regulations for Publishing an App through the PVS Khalsa Google Play Account.');
-    document.body.appendChild(f);
-    f.submit();
-    setTimeout(function () { document.body.removeChild(f); }, 4000);
+    p.append(ENTRIES.accept, 'I have read and accept version 1.1, dated 30 December 2026, of the Rules and Regulations for Publishing an App through the PVS Khalsa Google Play Account.');
+    return fetch('https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse', {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: p.toString()
+    });
   }
 
   document.getElementById('pubform').addEventListener('submit', function (ev) {
@@ -525,11 +513,17 @@ button.submit:disabled{background:#9aa7b5;border-color:#9aa7b5;cursor:not-allowe
     times.submitted = new Date().toISOString();
     data.times = times;
     var link = mailtoFallback(data);
-    postToForm(data);
-    document.getElementById('pubform').innerHTML =
-      '<div class="ok"><p><strong>Sent.</strong> We will contact you on WhatsApp about your application.</p>'
-      + '<p>Keep this page or the email link below. If you do not hear from us within two working days, '
-      + '<a href="' + link + '">send the same answers to support@pvskhalsa.in by email</a> and we will find them.</p></div>';
+    status.textContent = 'Sending...';
+    postToForm(data).then(function () {
+      document.getElementById('pubform').innerHTML =
+        '<div class="ok"><p><strong>Sent.</strong> We will contact you on WhatsApp about your application.</p>'
+        + '<p>Keep this page or the email link below. If you do not hear from us within two working days, '
+        + '<a href="' + link + '">send the same answers to support@pvskhalsa.in by email</a> and we will find them.</p></div>';
+    }).catch(function () {
+      status.textContent = '';
+      document.getElementById('fallback').innerHTML = '<div class="warn"><p>The form could not send just now. Nothing is lost: use this link to send the same answers by email.</p>'
+        + '<p><a class="button-link" href="' + link + '">Send these answers by email</a></p></div>';
+    });
   });
   refresh();
 })();
