@@ -1,6 +1,5 @@
-version=26.12.22-alpha50
-code=2611200
+version=26.12.22-alpha51
+code=2611201
 notes:
-A space is never a piece boundary, so a name like "Aakash Sharma" is spoken as one piece on every engine.
-The other languages' engines no longer start when the service is created, so nothing starts a second engine while you wait for the first word.
-The diagnostics now print per-engine first-audio numbers, average and slowest, so a delay report carries real milliseconds.
+Speech no longer goes silent when a TTS engine fails to answer.
+PVS TTS now rebinds straight away and continues the same utterance instead of waiting up to 90 seconds.
