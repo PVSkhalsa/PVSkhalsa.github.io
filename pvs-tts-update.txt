@@ -1,5 +1,10 @@
-version=26.12.22-alpha51
-code=2611201
+version=27.1.0
+code=2701000
 notes:
-Speech no longer goes silent when a TTS engine fails to answer.
-PVS TTS now rebinds straight away and continues the same utterance instead of waiting up to 90 seconds.
+Speech no longer goes silent when the engine fails to answer; it reconnects and carries on.
+Speech starts sooner after a touch; Speech Flow starts in about a second.
+Punjabi: matras named separately, tippi and bindi fixed, addak written out, words like vaheguru read right.
+Each announcer has its own audio channel.
+New pages: battery health, and clock, timer and stopwatch.
+Rate Us added; Privacy Policy and Terms in More options.
+No accessibility permission needed.
